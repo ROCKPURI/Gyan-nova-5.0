@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Gyan Nova</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="glass-theme.css">
+    <script src="profile-config.js"></script>
+</head>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2 cursor-pointer" onclick="showGyanNovaPopup()">
+                    <img src="logo.png" alt="GyanNova Logo" class="w-10 h-10 rounded-lg">
+                    <span class="text-2xl font-bold text-white">GyanNova</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-white transition-colors font-medium">Home</a>
+                    <a href="dashboard.html" class="text-purple-400 font-semibold">Dashboard</a>
+                </div>
+                <button class="md:hidden p-2 text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gyan Nova Logo Popup -->
+    <div id="gyanNovaModal"
+        class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center hidden">
+        <div class="glass-card max-w-md w-full mx-4 overflow-hidden border-neon-purple border shadow-neon-purple">
+            <div class="bg-gradient-to-r from-purple-900 to-black p-8 text-center relative border-b border-white/10">
+                <button onclick="hideGyanNovaPopup()"
+                    class="absolute top-4 right-4 text-white/60 hover:text-white text-2xl">&times;</button>
+                <div
+                    class="w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg shadow-purple-500/50">
+                    <span class="text-white font-bold text-4xl">G</span>
+                </div>
+                <h2 class="text-3xl font-bold mb-2 text-white">Gyan Nova</h2>
+                <p class="text-lg text-purple-300">✨ Illuminating Minds ✨</p>
+            </div>
+            <div class="p-8 text-center bg-black/40">
+                <div class="mb-6">
+                    <h3 class="text-xl font-bold text-white mb-4">Our Mission</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Gyan Nova is an innovative educational platform that combines cutting-edge AI technology
+                        with personalized learning experiences.
+                    </p>
+                </div>
+                <button onclick="hideGyanNovaPopup()"
+                    class="btn-primary w-full py-4 rounded-full font-bold transition-all">
+                    Start Learning Journey 🌟
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Selection Modal -->
+    <div id="profileModal"
+        class="fixed inset-0 bg-black/95 backdrop-blur-2xl z-50 flex items-center justify-center hidden transition-all duration-500">
+        <div class="glass-card max-w-5xl w-full mx-4 overflow-hidden border-neon-purple border-2 shadow-2xl opacity-0 scale-95"
+            id="modalContent">
+            <div
+                class="bg-gradient-to-r from-purple-900 via-black to-blue-900 text-white text-center py-8 border-b border-white/10">
+                <h2 class="text-4xl font-bold tracking-tight mb-2">Welcome to GyanNova</h2>
+                <p class="text-lg text-purple-300">Personalized Learning Intelligence Platform</p>
+            </div>
+            <div class="p-12 bg-black/60">
+                <h3 class="text-3xl font-bold text-center mb-12 text-white">Select Your Learning Profile</h3>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Ram Profile -->
+                    <button onclick="selectDashboardProfile('ram')"
+                        class="profile-card group relative p-10 rounded-3xl border border-white/10 bg-white/5 hover:border-neon-green hover:bg-green-500/10 transition-all duration-500 overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="text-6xl mb-6">🌱</div>
+                            <h4 class="text-2xl font-bold text-white mb-2">Ram Kumar</h4>
+                            <p class="text-gray-400 mb-6">Foundation Builder • Class 6-10</p>
+                            <div class="btn-primary py-3 rounded-xl opacity-80 group-hover:opacity-100">Select
+                                Foundation</div>
+                        </div>
+                    </button>
+
+                    <!-- Rahul Profile -->
+                    <button onclick="selectDashboardProfile('rahul')"
+                        class="profile-card group relative p-10 rounded-3xl border border-white/10 bg-white/5 hover:border-neon-purple hover:bg-purple-500/10 transition-all duration-500 overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="text-6xl mb-6">🚀</div>
+                            <h4 class="text-2xl font-bold text-white mb-2">Rahul Sharma</h4>
+                            <p class="text-gray-400 mb-6">Excellence Achiever • Advanced</p>
+                            <div class="btn-primary py-3 rounded-xl opacity-80 group-hover:opacity-100">Select Advanced
+                            </div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Welcome Banner -->
+        <div class="welcome-banner mb-8">
+            <div class="relative z-10">
+                <h1 class="text-4xl lg:text-6xl font-black mb-4 tracking-tighter leading-tight">
+                    Welcome back, <span id="studentName"
+                        class="bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">Student</span>!
+                    👋
+                </h1>
+                <p class="text-lg lg:text-xl text-white/60 mb-10 max-w-2xl font-medium leading-relaxed">
+                    Your learning journey is evolving. We've analyzed your recent performance—here's your personalized
+                    progress report.
+                </p>
+
+
+
+
+                <div class="flex flex-wrap gap-6 items-center">
+                    <!-- Clear Profile Button - Reimagined as a Quick Action -->
+                    <button onclick="clearLocalStorage()"
+                        class="glass-chip group flex items-center space-x-3 px-6 py-4 rounded-2xl hover:bg-red-500/10 hover:border-red-500/30 transition-all duration-300">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center group-hover:rotate-180 transition-transform duration-500">
+                            <span class="text-xl">🔄</span>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-xs uppercase tracking-widest opacity-50 font-bold">Quick
+                                Action</span>
+                            <span class="block font-bold text-sm text-white/90">Clear Profile</span>
+                        </div>
+                    </button>
+
+                    <!-- Divider -->
+                    <div class="hidden md:block w-px h-12 bg-white/10 mx-2"></div>
+
+                    <!-- Stats Cards -->
+                    <div class="flex items-center space-x-8">
+                        <div class="stat-mini flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center shadow-lg shadow-orange-500/20">
+                                <span class="text-2xl">🔥</span>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-widest opacity-50 font-bold">Current
+                                    Streak</span>
+                                <div class="flex items-baseline space-x-1">
+                                    <span class="text-2xl font-black text-white" id="currentStreak">0</span>
+                                    <span class="text-xs opacity-60">DAYS</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-mini flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center shadow-lg shadow-blue-500/20">
+                                <span class="text-2xl">🎯</span>
+                            </div>
+                            <div>
+                                <span
+                                    class="block text-xs uppercase tracking-widest opacity-50 font-bold">Accuracy</span>
+                                <span class="text-2xl font-black text-white block" id="overallAccuracy">85%</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-mini flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center shadow-lg shadow-purple-500/20">
+                                <span class="text-2xl">📚</span>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-widest opacity-50 font-bold">Solved</span>
+                                <span class="text-2xl font-black text-white block" id="totalProblemsSolved">127</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="stat-card rounded-2xl p-6 text-center">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-sage-green to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-xl">📐</span>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Mathematics</h3>
+                <div id="mathQuickPercent" class="text-2xl font-bold mb-1">87%</div>
+                <p class="text-sm text-white/60">Proficiency Level</p>
+                <div class="progress-bar h-2 mt-3">
+                    <div id="mathQuickBar" class="progress-fill" style="width: 87%"></div>
+                </div>
+                <button onclick="startLearning('mathematics')" class="btn-primary mt-4 w-full py-2 rounded-lg text-sm">
+                    Start Test
+                </button>
+            </div>
+
+            <div class="stat-card rounded-2xl p-6 text-center">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-orange-400 to-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-xl">🔬</span>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Science</h3>
+                <div id="scienceQuickPercent" class="text-2xl font-bold mb-1">79%
+                </div>
+                <p class="text-sm text-white/60">Proficiency Level</p>
+                <div class="progress-bar h-2 mt-3">
+                    <div id="scienceQuickBar" class="progress-fill" style="width: 79%"></div>
+                </div>
+                <button onclick="startLearning('science')" class="btn-primary mt-4 w-full py-2 rounded-lg text-sm">
+                    Start Test
+                </button>
+            </div>
+
+            <div class="stat-card rounded-2xl p-6 text-center">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-yellow-400 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-xl">📚</span>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">English</h3>
+                <div id="englishQuickPercent" class="text-2xl font-bold mb-1">92%</div>
+                <p class="text-sm text-white/60">Proficiency Level</p>
+                <div class="progress-bar h-2 mt-3">
+                    <div id="englishQuickBar" class="progress-fill" style="width: 92%"></div>
+                </div>
+                <button onclick="startLearning('english')" class="btn-primary mt-4 w-full py-2 rounded-lg text-sm">
+                    Start Test
+                </button>
+            </div>
+
+            <div class="stat-card rounded-2xl p-6 text-center">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-xl">🌍</span>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Social Studies</h3>
+                <div id="socialQuickPercent" class="text-2xl font-bold mb-1">74%</div>
+                <p class="text-sm text-white/60">Proficiency Level</p>
+                <div class="progress-bar h-2 mt-3">
+                    <div id="socialQuickBar" class="progress-fill" style="width: 74%"></div>
+                </div>
+                <button onclick="startLearning('social_studies')"
+                    class="btn-primary mt-4 w-full py-2 rounded-lg text-sm">
+                    Start Test
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Left Column - Charts and Analytics -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Performance Chart -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-6">Performance Trends</h3>
+                    <div class="chart-container" id="performanceChart"></div>
+                </div>
+
+                <!-- Subject Progress -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-6">Subject Progress</h3>
+                    <div class="space-y-6">
+                        <div class="subject-progress">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <span class="text-2xl">📐</span>
+                                    <span class="font-semibold text-white">Mathematics</span>
+                                </div>
+                                <div class="text-right">
+                                    <div id="mathProgressPercent" class="font-bold text-green-400">87%</div>
+                                    <div id="mathProblemsCount" class="text-sm text-white/40">45 problems</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar h-3">
+                                <div id="mathProgressBar" class="progress-fill" style="width: 87%"></div>
+                            </div>
+                        </div>
+
+                        <div class="subject-progress">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <span class="text-2xl">🔬</span>
+                                    <span class="font-semibold text-white">Science</span>
+                                </div>
+                                <div class="text-right">
+                                    <div id="scienceProgressPercent" class="font-bold text-orange-400">79%</div>
+                                    <div id="scienceProblemsCount" class="text-sm text-white/40">32 problems</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar h-3">
+                                <div id="scienceProgressBar" class="progress-fill" style="width: 79%"></div>
+                            </div>
+                        </div>
+
+                        <div class="subject-progress">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <span class="text-2xl">📚</span>
+                                    <span class="font-semibold text-gray-800">English</span>
+                                </div>
+                                <div class="text-right">
+                                    <div id="englishProgressPercent" class="font-bold text-gold">92%</div>
+                                    <div id="englishProblemsCount" class="text-sm text-gray-500">28 problems</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar h-3">
+                                <div id="englishProgressBar" class="progress-fill" style="width: 92%"></div>
+                            </div>
+                        </div>
+
+                        <div class="subject-progress">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <span class="text-2xl">🌍</span>
+                                    <span class="font-semibold text-gray-800">Social Studies</span>
+                                </div>
+                                <div class="text-right">
+                                    <div id="socialProgressPercent" class="font-bold text-slate-blue">74%</div>
+                                    <div id="socialProblemsCount" class="text-sm text-gray-500">22 problems</div>
+                                </div>
+                            </div>
+                            <div class="progress-bar h-3">
+                                <div id="socialProgressBar" class="progress-fill" style="width: 74%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weekly Activity -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Weekly Activity</h3>
+                    <div class="chart-container" id="activityChart"></div>
+                </div>
+            </div>
+
+            <!-- Right Column - Recommendations and Achievements -->
+            <div class="space-y-8">
+                <!-- AI Recommendations -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">AI Recommendations</h3>
+                    <div id="aiRecommendations" class="space-y-4">
+                        <div class="recommendation-card p-4 rounded-lg">
+                            <div class="flex items-start space-x-3">
+                                <div
+                                    class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-sm">💡</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Focus on Science</h4>
+                                    <p class="text-sm text-gray-600">Your science scores have room for improvement. Try
+                                        practicing 15 minutes daily.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="strength-card p-4 rounded-lg">
+                            <div class="flex items-start space-x-3">
+                                <div
+                                    class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-sm">🌟</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">English Excellence</h4>
+                                    <p class="text-sm text-gray-600">Great job! Your English skills are excellent.
+                                        Consider advanced topics.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="recommendation-card p-4 rounded-lg">
+                            <div class="flex items-start space-x-3">
+                                <div
+                                    class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-sm">🎯</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Practice Geometry</h4>
+                                    <p class="text-sm text-gray-600">Focus on geometry problems to boost your math
+                                        scores further.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Achievements</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center">
+                            <div class="achievement-badge">🔥</div>
+                            <h4 class="font-semibold text-gray-800 text-sm">5-Day Streak</h4>
+                            <p class="text-xs text-gray-600">Keep it up!</p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="achievement-badge">📚</div>
+                            <h4 class="font-semibold text-gray-800 text-sm">Bookworm</h4>
+                            <p class="text-xs text-gray-600">100 problems solved</p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="achievement-badge">🎯</div>
+                            <h4 class="font-semibold text-gray-800 text-sm">Sharp Shooter</h4>
+                            <p class="text-xs text-gray-600">90% accuracy</p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="achievement-badge">🚀</div>
+                            <h4 class="font-semibold text-gray-800 text-sm">Quick Learner</h4>
+                            <p class="text-xs text-gray-600">Fast problem solving</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Recent Activity</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                                <span class="text-green-600 text-sm">✓</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-gray-800">Solved Algebra problem</p>
+                                <p class="text-xs text-gray-500">2 minutes ago</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center">
+                                <span class="text-red-600 text-sm">✗</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-gray-800">Struggled with Geometry</p>
+                                <p class="text-xs text-gray-500">15 minutes ago</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                <span class="text-blue-600 text-sm">📚</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-gray-800">Started English session</p>
+                                <p class="text-xs text-gray-500">1 hour ago</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center">
+                                <span class="text-yellow-600 text-sm">🏆</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-gray-800">Earned achievement badge</p>
+                                <p class="text-xs text-gray-500">2 hours ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-card rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-6">Quick Actions</h3>
+                    <div class="space-y-3">
+                        <button onclick="startLearning('mathematics')"
+                            class="w-full btn-primary py-3 px-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
+                            <span>📐</span>
+                            <span>Practice Mathematics</span>
+                        </button>
+                        <button onclick="startLearning('science')"
+                            class="w-full btn-primary py-3 px-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
+                            <span>🔬</span>
+                            <span>Practice Science</span>
+                        </button>
+                        <button onclick="viewDetailedProgress()"
+                            class="w-full btn-secondary py-3 px-4 rounded-lg font-semibold">
+                            View Detailed Progress
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dashboard Analytics and Interactions
+        class Dashboard {
+            constructor() {
+                this.studentData = JSON.parse(localStorage.getItem('currentStudent') || '{}');
+                this.sessionData = JSON.parse(localStorage.getItem('lastSession') || '{}');
+                this.performanceLog = JSON.parse(localStorage.getItem('performanceLog') || '[]');
+                this.init();
+            }
+
+            init() {
+                this.loadStudentData();
+                applyDashboardProfileConfig();
+                this.initializeCharts();
+                this.animateElements();
+                this.updateRecommendations();
+            }
+
+            loadStudentData() {
+                // Update welcome message with profile name
+                const profileType = localStorage.getItem('profileType') || 'weak';
+                const profileName = profileType === 'strong' ? 'Rahul' : 'Ram';
+
+                // Check if there's a saved student name, otherwise use profile name
+                if (this.studentData.name) {
+                    document.getElementById('studentName').textContent = this.studentData.name;
+                } else {
+                    document.getElementById('studentName').textContent = profileName;
+                }
+
+                // Update stats from session data
+                if (this.sessionData.currentStreak) {
+                    document.getElementById('currentStreak').textContent = this.sessionData.currentStreak;
+                }
+
+                if (this.sessionData.accuracy) {
+                    document.getElementById('overallAccuracy').textContent = `${Math.round(this.sessionData.accuracy)}%`;
+                }
+
+                if (this.sessionData.problemsSolved) {
+                    document.getElementById('totalProblemsSolved').textContent = this.sessionData.problemsSolved;
+                }
+            }
+
+            initializeCharts() {
+                this.createPerformanceChart();
+                this.createActivityChart();
+            }
+
+            createPerformanceChart() {
+                const chartDom = document.getElementById('performanceChart');
+                const myChart = echarts.init(chartDom);
+
+                const option = {
+                    tooltip: {
+                        trigger: 'axis',
+                        axisPointer: {
+                            type: 'cross',
+                            label: {
+                                backgroundColor: '#6a7985'
+                            }
+                        }
+                    },
+                    legend: {
+                        data: ['Mathematics', 'Science', 'English', 'Social Studies']
+                    },
+                    grid: {
+                        left: '3%',
+                        right: '4%',
+                        bottom: '3%',
+                        containLabel: true
+                    },
+                    xAxis: [
+                        {
+                            type: 'category',
+                            boundaryGap: false,
+                            data: ['Week 1', 'Week 2', 'Week 3', 'Week 4', 'Week 5', 'Week 6']
+                        }
+                    ],
+                    yAxis: [
+                        {
+                            type: 'value',
+                            min: 0,
+                            max: 100,
+                            axisLabel: {
+                                formatter: '{value}%'
+                            }
+                        }
+                    ],
+                    series: [
+                        {
+                            name: 'Mathematics',
+                            type: 'line',
+                            stack: 'Total',
+                            smooth: true,
+                            lineStyle: {
+                                width: 3,
+                                color: '#2D5A3D'
+                            },
+                            areaStyle: {
+                                color: {
+                                    type: 'linear',
+                                    x: 0,
+                                    y: 0,
+                                    x2: 0,
+                                    y2: 1,
+                                    colorStops: [{
+                                        offset: 0, color: 'rgba(45, 90, 61, 0.3)'
+                                    }, {
+                                        offset: 1, color: 'rgba(45, 90, 61, 0.1)'
+                                    }]
+                                }
+                            },
+                            data: [65, 72, 78, 82, 85, 87]
+                        },
+                        {
+                            name: 'Science',
+                            type: 'line',
+                            stack: 'Total',
+                            smooth: true,
+                            lineStyle: {
+                                width: 3,
+                                color: '#C4704A'
+                            },
+                            areaStyle: {
+                                color: {
+                                    type: 'linear',
+                                    x: 0,
+                                    y: 0,
+                                    x2: 0,
+                                    y2: 1,
+                                    colorStops: [{
+                                        offset: 0, color: 'rgba(196, 112, 74, 0.3)'
+                                    }, {
+                                        offset: 1, color: 'rgba(196, 112, 74, 0.1)'
+                                    }]
+                                }
+                            },
+                            data: [58, 65, 70, 74, 76, 79]
+                        },
+                        {
+                            name: 'English',
+                            type: 'line',
+                            stack: 'Total',
+                            smooth: true,
+                            lineStyle: {
+                                width: 3,
+                                color: '#D4A574'
+                            },
+                            areaStyle: {
+                                color: {
+                                    type: 'linear',
+                                    x: 0,
+                                    y: 0,
+                                    x2: 0,
+                                    y2: 1,
+                                    colorStops: [{
+                                        offset: 0, color: 'rgba(212, 165, 116, 0.3)'
+                                    }, {
+                                        offset: 1, color: 'rgba(212, 165, 116, 0.1)'
+                                    }]
+                                }
+                            },
+                            data: [78, 82, 85, 88, 90, 92]
+                        },
+                        {
+                            name: 'Social Studies',
+                            type: 'line',
+                            stack: 'Total',
+                            smooth: true,
+                            lineStyle: {
+                                width: 3,
+                                color: '#4A5568'
+                            },
+                            areaStyle: {
+                                color: {
+                                    type: 'linear',
+                                    x: 0,
+                                    y: 0,
+                                    x2: 0,
+                                    y2: 1,
+                                    colorStops: [{
+                                        offset: 0, color: 'rgba(74, 85, 104, 0.3)'
+                                    }, {
+                                        offset: 1, color: 'rgba(74, 85, 104, 0.1)'
+                                    }]
+                                }
+                            },
+                            data: [62, 68, 71, 73, 72, 74]
+                        }
+                    ]
+                };
+
+                myChart.setOption(option);
+
+                // Make chart responsive
+                window.addEventListener('resize', () => {
+                    myChart.resize();
+                });
+            }
+
+            createActivityChart() {
+                const chartDom = document.getElementById('activityChart');
+                const myChart = echarts.init(chartDom);
+
+                const option = {
+                    tooltip: {
+                        trigger: 'axis',
+                        backgroundColor: 'rgba(0, 0, 0, 0.9)',
+                        borderColor: 'rgba(168, 85, 247, 0.4)',
+                        borderWidth: 1,
+                        textStyle: { color: '#ffffff' },
+                        axisPointer: { type: 'shadow' }
+                    },
+                    grid: {
+                        left: '3%',
+                        right: '4%',
+                        bottom: '3%',
+                        containLabel: true
+                    },
+                    xAxis: {
+                        type: 'category',
+                        data: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                        axisLabel: { color: 'rgba(255, 255, 255, 0.5)' },
+                        axisLine: { lineStyle: { color: 'rgba(255, 255, 255, 0.1)' } }
+                    },
+                    yAxis: {
+                        type: 'value',
+                        axisLabel: { color: 'rgba(255, 255, 255, 0.5)' },
+                        axisLine: { lineStyle: { color: 'rgba(255, 255, 255, 0.1)' } },
+                        splitLine: { lineStyle: { color: 'rgba(255, 255, 255, 0.05)' } }
+                    },
+                    series: [
+                        {
+                            name: 'Problems Solved',
+                            type: 'bar',
+                            data: [12, 8, 15, 10, 18, 6, 14],
+                            itemStyle: {
+                                color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                    { offset: 0, color: '#3b82f6' },
+                                    { offset: 1, color: '#a855f7' }
+                                ]),
+                                borderRadius: [6, 6, 0, 0]
+                            },
+                            barWidth: '50%'
+                        }
+                    ]
+                };
+
+                myChart.setOption(option);
+
+                // Make chart responsive
+                window.addEventListener('resize', () => {
+                    myChart.resize();
+                });
+            }
+
+            animateElements() {
+                // Animate welcome banner
+                anime({
+                    targets: '.welcome-banner',
+                    translateX: [-20, 0],
+                    opacity: [0, 1],
+                    duration: 800,
+                    easing: 'easeOutCubic'
+                });
+
+                // Animate stat cards
+                const statCards = document.querySelectorAll('.stat-card');
+                statCards.forEach((card, index) => {
+                    anime({
+                        targets: card,
+                        translateY: [50, 0],
+                        opacity: [0, 1],
+                        duration: 600,
+                        delay: index * 100,
+                        easing: 'easeOutCubic'
+                    });
+                });
+
+                // Animate progress bars
+                setTimeout(() => {
+                    const progressBars = document.querySelectorAll('.progress-fill');
+                    progressBars.forEach((bar, index) => {
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+
+                        anime({
+                            targets: bar,
+                            width: width,
+                            duration: 1000,
+                            delay: index * 200,
+                            easing: 'easeOutCubic'
+                        });
+                    });
+                }, 500);
+
+                // Animate achievement badges
+                const badges = document.querySelectorAll('.achievement-badge');
+                badges.forEach((badge, index) => {
+                    anime({
+                        targets: badge,
+                        scale: [0.8, 1],
+                        rotate: [0, 360],
+                        duration: 800,
+                        delay: 1000 + (index * 100),
+                        easing: 'easeOutElastic(1, .8)'
+                    });
+                });
+            }
+
+            updateRecommendations() {
+                // Analyze performance data to generate personalized recommendations
+                const recommendations = this.generatePersonalizedRecommendations();
+
+                // This would typically update the recommendations panel
+                // For now, we'll use the static recommendations in the HTML
+                console.log('Personalized recommendations:', recommendations);
+            }
+
+            generatePersonalizedRecommendations() {
+                // Analyze student performance and generate recommendations
+                const recommendations = [];
+
+                // Example recommendation logic
+                if (this.sessionData.accuracy < 70) {
+                    recommendations.push({
+                        type: 'weakness',
+                        title: 'Practice Fundamentals',
+                        description: 'Focus on basic concepts to build a stronger foundation.',
+                        priority: 'high'
+                    });
+                }
+
+                if (this.sessionData.currentStreak >= 5) {
+                    recommendations.push({
+                        type: 'strength',
+                        title: 'Challenge Yourself',
+                        description: 'You\'re on a streak! Try some harder problems.',
+                        priority: 'medium'
+                    });
+                }
+
+                return recommendations;
+            }
+        }
+
+        // Gyan Nova Popup Functions
+        function showGyanNovaPopup() {
+            document.getElementById('gyanNovaModal').classList.remove('hidden');
+        }
+
+        function hideGyanNovaPopup() {
+            document.getElementById('gyanNovaModal').classList.add('hidden');
+        }
+
+        // Global functions
+        function startLearning(subject) {
+            // Check if profile is selected first
+            const profileType = localStorage.getItem('profileType');
+            if (!profileType) {
+                alert('Please select your learning profile (Ram or Rahul) before starting a test!');
+                return;
+            }
+
+            // Save selected subject and redirect to learning page
+            const studentData = JSON.parse(localStorage.getItem('currentStudent') || '{}');
+            studentData.selectedSubject = subject;
+            studentData.subject = subject; // Ensure this is set for learning.html to pick it up
+            localStorage.setItem('currentStudent', JSON.stringify(studentData));
+
+            // Redirect to learning.html with class and subject parameters
+            // The learning.html page will handle topic selection
+            window.location.href = `learning.html?action=quiz&subject=${subject}`;
+        }
+
+        function viewDetailedProgress() {
+            window.location.href = 'progress.html';
+        }
+
+        // Profile selection for dashboard
+        function selectDashboardProfile(profileType) {
+            // Save profile to localStorage
+            localStorage.setItem('profileType', profileType);
+
+            // Set student name based on profile
+            const profileName = profileType === 'rahul' ? 'Rahul Sharma' : 'Ram Kumar';
+            const studentData = {
+                name: profileName,
+                profileType: profileType
+            };
+            localStorage.setItem('currentStudent', JSON.stringify(studentData));
+
+            // Animate modal exit
+            const modalContent = document.getElementById('modalContent');
+            modalContent.style.transform = 'scale(0.9)';
+            modalContent.style.opacity = '0';
+
+            setTimeout(() => {
+                // Hide modal and mark as seen
+                localStorage.setItem('profileModalSeen', 'true');
+                const modalEl = document.getElementById('profileModal');
+                if (modalEl) modalEl.classList.add('hidden');
+
+                // Update dashboard with profile-specific data
+                updateDashboardForProfile(profileType);
+
+                // Update student name with animation
+                const nameElement = document.getElementById('studentName');
+                nameElement.textContent = profileName;
+                anime({
+                    targets: nameElement,
+                    scale: [0.8, 1],
+                    opacity: [0, 1],
+                    duration: 800,
+                    easing: 'easeOutElastic(1, .8)'
+                });
+            }, 500);
+        }
+
+        // Function to ensure the profile selection modal is shown when needed
+        function checkProfileSelection() {
+            // Force popup to show on every reload for testing
+            localStorage.removeItem('profileModalSeen');
+            localStorage.removeItem('profileType');
+
+            const profileModalSeen = localStorage.getItem('profileModalSeen');
+            const profileType = localStorage.getItem('profileType');
+
+            console.log('Checking profile selection:', { profileModalSeen, profileType });
+
+            if (!profileType || !profileModalSeen) {
+                const modalEl = document.getElementById('profileModal');
+                const modalContent = document.getElementById('modalContent');
+
+                if (modalEl && modalContent) {
+                    console.log('Showing profile modal');
+                    modalEl.classList.remove('hidden');
+
+                    // Animate modal entrance
+                    setTimeout(() => {
+                        modalContent.style.transform = 'scale(1)';
+                        modalContent.style.opacity = '1';
+                    }, 100);
+                } else {
+                    console.error('Modal elements not found');
+                }
+            }
+        }
+
+        // Remove inline profile selector block if present
+        function removeInlineProfileSection() {
+            const inlineContainer = Array.from(document.querySelectorAll('div.p-8')).find(el => !el.closest('#profileModal') && el.querySelector('h3') && el.querySelector('h3').textContent.trim() === 'Who are you?');
+            if (inlineContainer) {
+                const header = inlineContainer.previousElementSibling;
+                if (header && header.matches('.bg-gradient-to-r.from-sage-green.to-terracotta.p-8.text-white.text-center')) {
+                    header.remove();
+                }
+                inlineContainer.remove();
+            }
+        }
+
+        // Initialize performance chart with profile-specific data
+        function initPerformanceChart(chartData) {
+            const ctx = document.getElementById('performanceChart');
+            if (!ctx) return;
+
+            // Destroy existing chart if it exists
+            if (window.performanceChartInstance) {
+                window.performanceChartInstance.dispose();
+            }
+
+            const chart = echarts.init(ctx);
+            window.performanceChartInstance = chart;
+
+            const option = {
+                tooltip: {
+                    trigger: 'axis',
+                    backgroundColor: 'rgba(0, 0, 0, 0.9)',
+                    borderColor: 'rgba(168, 85, 247, 0.4)',
+                    borderWidth: 1,
+                    textStyle: {
+                        color: '#ffffff'
+                    }
+                },
+                legend: {
+                    data: ['Mathematics', 'Science', 'English', 'Social Studies'],
+                    top: 10,
+                    textStyle: {
+                        color: '#ffffff',
+                        fontSize: 12
+                    }
+                },
+                grid: {
+                    left: '3%',
+                    right: '4%',
+                    bottom: '3%',
+                    containLabel: true
+                },
+                xAxis: {
+                    type: 'category',
+                    boundaryGap: false,
+                    data: ['Week 1', 'Week 2', 'Week 3', 'Week 4', 'Week 5'],
+                    axisLine: {
+                        lineStyle: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        }
+                    },
+                    axisLabel: {
+                        color: 'rgba(255, 255, 255, 0.5)'
+                    }
+                },
+                yAxis: {
+                    type: 'value',
+                    min: 0,
+                    max: 100,
+                    axisLabel: {
+                        formatter: '{value}%',
+                        color: 'rgba(255, 255, 255, 0.5)'
+                    },
+                    axisLine: {
+                        lineStyle: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        }
+                    },
+                    splitLine: {
+                        lineStyle: {
+                            color: 'rgba(255, 255, 255, 0.05)'
+                        }
+                    }
+                },
+                series: [
+                    {
+                        name: 'Mathematics',
+                        type: 'line',
+                        data: chartData[0],
+                        smooth: true,
+                        lineStyle: { width: 3, color: '#a855f7' },
+                        itemStyle: { color: '#a855f7' },
+                        areaStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: 'rgba(168, 85, 247, 0.3)' },
+                                { offset: 1, color: 'transparent' }
+                            ])
+                        }
+                    },
+                    {
+                        name: 'Science',
+                        type: 'line',
+                        data: chartData[1],
+                        smooth: true,
+                        lineStyle: { width: 3, color: '#ec4899' },
+                        itemStyle: { color: '#ec4899' },
+                        areaStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: 'rgba(236, 72, 153, 0.3)' },
+                                { offset: 1, color: 'transparent' }
+                            ])
+                        }
+                    },
+                    {
+                        name: 'English',
+                        type: 'line',
+                        data: chartData[2],
+                        smooth: true,
+                        lineStyle: { width: 3, color: '#3b82f6' },
+                        itemStyle: { color: '#3b82f6' },
+                        areaStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: 'rgba(59, 130, 246, 0.3)' },
+                                { offset: 1, color: 'transparent' }
+                            ])
+                        }
+                    },
+                    {
+                        name: 'Social Studies',
+                        type: 'line',
+                        data: chartData[3],
+                        smooth: true,
+                        lineStyle: { width: 3, color: '#22c55e' },
+                        itemStyle: { color: '#22c55e' },
+                        areaStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: 'rgba(34, 197, 94, 0.3)' },
+                                { offset: 1, color: 'transparent' }
+                            ])
+                        }
+                    }
+                ]
+            };
+
+            chart.setOption(option);
+
+            // Add entrance animation
+            anime({
+                targets: '#performanceChart',
+                scale: [0.9, 1],
+                opacity: [0, 1],
+                duration: 800,
+                easing: 'easeOutCubic'
+            });
+        }
+
+        // Clear localStorage function for testing
+        function clearLocalStorage() {
+            localStorage.clear();
+            alert('LocalStorage cleared! Refresh the page to see the profile modal.');
+        }
+
+        // Initialize dashboard
+        let dashboard;
+        document.addEventListener('DOMContentLoaded', () => {
+            removeInlineProfileSection(); // Remove inline duplicates
+            checkProfileSelection(); // Show modal if needed
+            dashboard = new Dashboard();
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>

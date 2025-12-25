@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<!-- Version 2.0 - Enhanced UI with Animations and Tab Detection - Last Updated: 2025-12-16 17:59 -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>GyanNova - Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sage-green': '#9CAF88',
+                        'terracotta': '#D4A574',
+                        'gold': '#D4A574',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script>
+        // Global error handler to show errors on screen
+        window.onerror = function (msg, url, line, col, error) {
+            const errorBox = document.createElement('div');
+            errorBox.style.position = 'fixed';
+            errorBox.style.bottom = '0';
+            errorBox.style.left = '0';
+            errorBox.style.width = '100%';
+            errorBox.style.backgroundColor = '#fee2e2';
+            errorBox.style.color = '#dc2626';
+            errorBox.style.padding = '1rem';
+            errorBox.style.zIndex = '99999';
+            errorBox.style.borderTop = '2px solid #dc2626';
+            errorBox.innerHTML = `<strong>Error:</strong> ${msg} <br> <small>${url}:${line}:${col}</small>`;
+            document.body.appendChild(errorBox);
+            return false;
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="glass-theme.css">
+    <script src="content_database.js"></script>
+    <script src="ai_question_auto_replacer.js"></script>
+    <style>
+        /* Essential Quiz Animations only - Layout is now in glass-theme.css */
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .correct-answer {
+            background-color: rgba(34, 197, 94, 0.2) !important;
+            border-color: var(--neon-green) !important;
+            animation: correctPulse 0.5s ease-out;
+        }
+
+        @keyframes correctPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.02);
+            }
+        }
+
+        .incorrect-answer {
+            background-color: rgba(239, 68, 68, 0.2) !important;
+            border-color: #ef4444 !important;
+            animation: shake 0.5s ease-out;
+        }
+
+        @keyframes shake {
+
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(-5px);
+            }
+
+            75% {
+                transform: translateX(5px);
+            }
+        }
+
+        .spinner {
+            border: 3px solid rgba(168, 85, 247, 0.3);
+            border-top: 3px solid var(--neon-purple);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen">
+    <!-- Tab Visibility Warning Overlay Removed -->
+
+    <header class="sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <div class="flex items-center space-x-3">
+                    <img src="logo.png" alt="GyanNova Logo" class="w-10 h-10 rounded-lg">
+                    <h1 class="text-3xl font-bold text-white mb-0">GyanNova</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div id="studentInfo" class="text-right hidden md:block">
+                        <div id="studentName" class="font-bold text-white"></div>
+                        <div id="studentClass" class="text-sm text-white/60"></div>
+                    </div>
+                    <button onclick="window.location.href='dashboard.html'"
+                        class="btn-secondary px-6 py-2 rounded-xl font-medium transition-all">
+                        ← Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div id="selectionSection" class="glass-card p-10 mb-8 fade-in">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl font-bold text-white mb-3">
+                    Personalized Test Setup</h2>
+                <p class="text-white/60 text-lg">Select your grade and topic to begin your AI-powered assessment</p>
+            </div>
+
+            <div class="mb-10">
+                <div class="flex items-center mb-8">
+                    <div
+                        class="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow-lg shadow-purple-500/30">
+                        1</div>
+                    <h3 class="text-2xl font-bold text-white">Choose Your Grade</h3>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-5" id="classSelection">
+                </div>
+            </div>
+
+            <div class="mb-10" id="topicSection" style="display: none;">
+                <div class="flex items-center mb-8">
+                    <div
+                        class="w-12 h-12 bg-gradient-to-br from-pink-500 to-orange-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow-lg shadow-pink-500/30">
+                        2</div>
+                    <h3 class="text-2xl font-bold text-white">Choose Your Topic</h3>
+                </div>
+                <div class="space-y-6" id="topicSelection">
+                </div>
+            </div>
+
+            <div class="text-center" id="startButtonSection" style="display: none;">
+                <button onclick="startQuiz()" id="startLearningButton"
+                    class="group relative px-12 py-5 bg-gradient-to-r from-sage-green to-green-600 text-white rounded-2xl font-bold text-xl hover:shadow-2xl transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none overflow-hidden"
+                    disabled>
+                    <span class="relative z-10 flex items-center justify-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                        Start Learning Journey
+                    </span>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-green-600 to-sage-green opacity-0 group-hover:opacity-100 transition-opacity">
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <div id="quizSection" class="glass-card p-8" style="display: none;">
+            <div class="flex justify-between items-center mb-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-white">Assessment Session</h2>
+                    <p class="text-white/60">Question <span id="currentQuestion"
+                            class="text-purple-400 font-bold">1</span> of <span id="totalQuestions"
+                            class="text-white">0</span></p>
+                </div>
+                <div class="text-right">
+                    <div class="text-3xl font-bold text-purple-400" id="scoreDisplay">0</div>
+                    <div class="text-xs uppercase tracking-widest text-white/40">Current Score</div>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <div class="bg-gray-200 rounded-full h-2">
+                    <div id="quizProgress" class="bg-sage-green h-2 rounded-full progress-bar" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div id="questionDisplay" class="mb-10 min-h-[300px] flex items-center justify-center">
+                <div class="text-center text-white/40 italic">Initializing intelligent assessment questions...</div>
+            </div>
+
+            <div class="flex justify-between gap-4 mt-8">
+                <button onclick="previousQuestion()" id="prevButton"
+                    class="btn-secondary px-8 py-3 rounded-xl disabled:opacity-20" style="display: none;">
+                    Previous
+                </button>
+                <div class="flex-grow"></div>
+                <button onclick="nextQuestion()" id="nextButton" class="btn-primary px-10 py-3 rounded-xl">
+                    Next Question →
+                </button>
+                <button onclick="submitQuiz()" id="submitButton"
+                    class="btn-primary px-12 py-3 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600"
+                    style="display: none;">
+                    Finalize Assessment
+                </button>
+            </div>
+        </div>
+
+        <div id="resultsSection" class="glass-card p-12 text-center" style="display: none;">
+            <div class="max-w-md mx-auto">
+                <div
+                    class="w-32 h-32 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-8 shadow-glow">
+                    <span class="text-6xl">🏆</span>
+                </div>
+                <h2 class="text-4xl font-bold text-white mb-2">Assessment Complete!</h2>
+                <div class="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 mb-8"
+                    id="finalScore">0%</div>
+                <p class="text-white/60 mb-10 text-lg">Your personalized learning path has been updated based on your
+                    performance.</p>
+                <div class="grid grid-cols-2 gap-4">
+                    <button onclick="restartQuiz()" class="btn-primary py-4 rounded-2xl">
+                        Restart Test
+                    </button>
+                    <button onclick="backToSelection()" class="btn-secondary py-4 rounded-2xl">
+                        Change Topic
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global variables
+        let selectedClass = null;
+        let selectedSubject = null; // Still needed internally for data fetching
+        let selectedTopic = null;
+        let currentQuestionIndex = 0;
+        let questions = [];
+        let score = 0;
+        let studentData = {};
+
+        // Class and subject data (kept for topic dropdown population)
+        // UPDATED: LATEST CBSE/NCERT SYLLABUS 2025-26 - NEP/NCF Compliant
+        const classData = window.CLASS_DATA_MAPPING || {};
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function () {
+            try {
+                console.log('DOM Loaded. Initializing...');
+                loadStudentData();
+                populateClasses();
+                console.log('Classes populated.');
+            } catch (e) {
+                console.error('Error during initialization:', e);
+                const errorBox = document.createElement('div');
+                errorBox.innerHTML = 'Initialization Error: ' + e.message;
+                errorBox.style.color = 'red';
+                document.body.prepend(errorBox);
+            }
+        });
+
+        function loadStudentData() {
+            const studentDataStr = localStorage.getItem('currentStudent');
+            if (studentDataStr) {
+                studentData = JSON.parse(studentDataStr);
+                const nameDisplay = document.getElementById('studentName');
+                const classDisplay = document.getElementById('studentClass');
+                if (nameDisplay) nameDisplay.textContent = studentData.name || 'Student';
+                if (classDisplay) classDisplay.textContent = studentData.class ? `Class ${studentData.class}` : '';
+            }
+        }
+
+        // Populate classes
+        function populateClasses() {
+            console.log('populateClasses called');
+            const classSelection = document.getElementById('classSelection');
+            if (!classSelection) {
+                console.error('classSelection element not found!');
+                return;
+            }
+
+            classSelection.innerHTML = ''; // Clear previous content
+            // Show Classes 6-10
+            const classes = [6, 7, 8, 9, 10];
+            const colors = [
+                'from-blue-400 to-blue-600',
+                'from-purple-400 to-purple-600',
+                'from-green-400 to-green-600',
+                'from-orange-400 to-orange-600',
+                'from-pink-400 to-pink-600'
+            ];
+
+            classes.forEach((classNum, index) => {
+                try {
+                    const classCard = document.createElement('div');
+                    classCard.className = 'option-card group bg-white border-2 border-gray-200 rounded-2xl p-6 text-center cursor-pointer transform transition-all duration-300 hover:shadow-xl';
+                    classCard.setAttribute('data-class', classNum);
+                    classCard.innerHTML = `
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gradient-to-br ${colors[index]} rounded-2xl flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-800 mb-1">${classNum}</div>
+                    <div class="text-sm font-medium text-gray-600">Class ${classNum}</div>
+                `;
+                    classCard.onclick = (event) => selectClass(classNum, event.currentTarget);
+                    classSelection.appendChild(classCard);
+                } catch (e) {
+                    console.error('Error creating card for class ' + classNum, e);
+                }
+            });
+        }
+
+        // Select class - now jumps directly to topics
+        function selectClass(classNum, cardElement) {
+            selectedClass = classNum;
+            selectedSubject = null; // Reset subject/topic on class change
+            selectedTopic = null;
+
+            // Update UI: Remove 'selected' from all class cards
+            document.querySelectorAll('#classSelection .option-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            // Add 'selected' to the clicked card
+            cardElement.classList.add('selected');
+
+            // Hide lower sections and disable start button
+            document.getElementById('topicSection').style.display = 'none';
+            document.getElementById('startButtonSection').style.display = 'none';
+            document.getElementById('startLearningButton').disabled = true;
+
+            // Save to student data
+            studentData.class = classNum;
+            localStorage.setItem('currentStudent', JSON.stringify(studentData));
+            document.getElementById('studentClass').textContent = `Class ${classNum}`;
+
+            // Show Topic section with combined subjects
+            document.getElementById('topicSection').style.display = 'block';
+            populateCombinedTopics(classNum);
+
+            // Animate
+            anime({ targets: '#topicSection', translateY: [20, 0], opacity: [0, 1], duration: 500, easing: 'easeOutCubic' });
+        }
+
+        /**
+         * New function to populate topics grouped by their subject.
+         * @param {number} classNum 
+         */
+        function populateCombinedTopics(classNum) {
+            const topicSelection = document.getElementById('topicSelection');
+            topicSelection.innerHTML = ''; // Clear previous topics
+
+            if (!classData[classNum]) {
+                console.error(`Data for Class ${classNum} not found approach 1!`);
+                topicSelection.innerHTML = `<div class="p-8 text-center bg-yellow-50 rounded-xl border border-yellow-200">
+                    <h4 class="text-xl font-bold text-yellow-700">Class Data Missing</h4>
+                    <p class="text-gray-600">The curriculum for Class ${classNum} is currently being updated. Please try another class.</p>
+                </div>`;
+                return;
+            }
+
+            let classSubjects = classData[classNum].subjects;
+            const classTopics = classData[classNum].topics;
+
+            // Strict filtering: If studentData has a subject, SHOW ONLY THAT SUBJECT
+            if (studentData.subject && studentData.subject.toLowerCase() !== 'all') {
+                const targetSubject = studentData.subject.toLowerCase().replace('_', ' ');
+                classSubjects = classSubjects.filter(subj =>
+                    subj.toLowerCase().replace('_', ' ') === targetSubject ||
+                    subj.toLowerCase() === targetSubject
+                );
+            }
+
+            // Subject icons and colors
+            const subjectConfig = {
+                'Mathematics': { icon: '📐', color: 'from-blue-500 to-blue-700', bgColor: 'bg-blue-50', borderColor: 'border-blue-200' },
+                'Science': { icon: '🔬', color: 'from-green-500 to-green-700', bgColor: 'bg-green-50', borderColor: 'border-green-200' },
+                'English': { icon: '📚', color: 'from-purple-500 to-purple-700', bgColor: 'bg-purple-50', borderColor: 'border-purple-200' },
+                'Social Studies': { icon: '🌍', color: 'from-orange-500 to-orange-700', bgColor: 'bg-orange-50', borderColor: 'border-orange-200' },
+                'Hindi': { icon: '🇮🇳', color: 'from-pink-500 to-pink-700', bgColor: 'bg-pink-50', borderColor: 'border-pink-200' }
+            };
+
+            classSubjects.forEach(subject => {
+                const topics = classTopics[subject] || [];
+                const config = subjectConfig[subject] || { icon: '📖', color: 'from-gray-500 to-gray-700', bgColor: 'bg-gray-50', borderColor: 'border-gray-200' };
+
+                if (topics.length > 0) {
+                    // 1. Subject Header with icon
+                    const subjectHeader = document.createElement('div');
+                    subjectHeader.className = 'flex items-center mt-6 mb-4 pb-3 border-b-2 ' + config.borderColor;
+                    subjectHeader.innerHTML = `
+                        <div class="w-12 h-12 bg-gradient-to-br ${config.color} rounded-xl flex items-center justify-center text-2xl mr-3 shadow-lg">
+                            ${config.icon}
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800">${subject}</h4>
+                        <span class="ml-auto text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">${topics.length} topics</span>
+                    `;
+                    topicSelection.appendChild(subjectHeader);
+
+                    // 2. Topics Grid for the subject
+                    const topicGrid = document.createElement('div');
+                    topicGrid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4';
+
+                    topics.forEach(topic => {
+                        const topicCard = document.createElement('div');
+                        topicCard.className = `option-card group bg-white border-2 ${config.borderColor} rounded-xl p-4 cursor-pointer transform transition-all duration-300 hover:shadow-lg hover:-translate-y-1`;
+                        // Store both topic and subject in data attributes
+                        topicCard.setAttribute('data-topic', topic);
+                        topicCard.setAttribute('data-subject', subject);
+                        topicCard.innerHTML = `
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 ${config.bgColor} rounded-lg flex items-center justify-center text-xl mr-3 flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    ${config.icon}
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="font-semibold text-gray-800 mb-1 line-clamp-2">${topic}</div>
+                                    <div class="text-xs text-gray-500">${subject}</div>
+                                </div>
+                            </div>
+                        `;
+                        // Pass both topic and subject to the selection function
+                        topicCard.onclick = (event) => selectTopic(topic, subject, event.currentTarget);
+                        topicGrid.appendChild(topicCard);
+                    });
+
+                    topicSelection.appendChild(topicGrid);
+                }
+            });
+        }
+
+        // Select topic - now also sets the selectedSubject
+        function selectTopic(topic, subject, cardElement) {
+            selectedTopic = topic;
+            selectedSubject = subject; // Crucial: Store the subject from the data attribute
+
+            // Update UI: Remove 'selected' from ALL topic cards (across all subjects)
+            document.querySelectorAll('#topicSelection .option-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            cardElement.classList.add('selected');
+
+            // Enable start button
+            document.getElementById('startButtonSection').style.display = 'block';
+            document.getElementById('startLearningButton').disabled = false;
+
+            // Save to student data
+            studentData.topic = topic;
+            studentData.subject = subject;
+            localStorage.setItem('currentStudent', JSON.stringify(studentData));
+
+            // Animate
+            anime({ targets: '#startButtonSection', translateY: [20, 0], opacity: [0, 1], duration: 500, easing: 'easeOutCubic' });
+        }
+
+        // Start quiz (rest of the functions remain mostly the same)
+        async function startQuiz() {
+            if (!selectedClass || !selectedSubject || !selectedTopic) {
+                alert('Please select class and topic before starting! (Subject is now determined automatically)');
+                return;
+            }
+
+            // Show loading state in quiz section
+            document.getElementById('selectionSection').style.display = 'none';
+            document.getElementById('quizSection').style.display = 'block';
+            document.getElementById('questionDisplay').innerHTML = '<div class="text-center text-gray-500 text-lg py-10">Loading questions from ' + selectedTopic + '...</div>';
+
+            // Load questions
+            await loadQuestions();
+
+            // Check if questions were loaded successfully
+            if (questions.length === 0) {
+                document.getElementById('questionDisplay').innerHTML = '<div class="text-center text-red-600 text-lg py-10">Could not load questions for this topic.</div>';
+                document.getElementById('nextButton').style.display = 'none';
+                document.getElementById('submitButton').style.display = 'none';
+                return;
+            }
+
+            // Reset quiz state and display first question
+            currentQuestionIndex = 0;
+            score = 0;
+            document.getElementById('scoreDisplay').textContent = '0';
+            document.getElementById('totalQuestions').textContent = questions.length;
+            displayQuestion();
+
+            // Animate
+            anime({ targets: '#quizSection', translateY: [30, 0], opacity: [0, 1], duration: 800, easing: 'easeOutCubic' });
+        }
+
+        // Load questions using Phi-3.5 AI
+        async function loadQuestions() {
+            try {
+                // Show loading state
+                document.getElementById('questionDisplay').innerHTML = `
+                    <div class="ai-generating py-10 text-center">
+                        <div class="ai-spinner mb-4 mx-auto"></div>
+                        <h3 class="text-xl font-bold text-sage-green">✨ Loading your personalized quiz...</h3>
+                        <p class="text-gray-600 mt-2">Topic: ${selectedTopic}</p>
+                        <p class="text-sm text-gray-400">Preparing interactive CBSE questions for Class ${selectedClass}</p>
+                        <p class="text-sm text-green-500 mt-4 font-semibold">⚡ AI is preparing questions just for you...</p>
+                    </div>
+                `;
+
+                // Fetch AI-generated questions
+                questions = await aiQuestionReplacer.generateQuestionsForTopic(
+                    selectedSubject,
+                    selectedClass,
+                    selectedTopic,
+                    5 // Generate 5 unique questions
+                );
+
+                if (!questions || questions.length === 0) {
+                    throw new Error("AI failed to return questions");
+                }
+
+                console.log(`✅ Loaded ${questions.length} AI-generated questions!`);
+            } catch (error) {
+                console.error('Groq API Error:', error);
+                document.getElementById('questionDisplay').innerHTML = `
+                    <div class="p-8 text-center bg-red-50 rounded-xl border border-red-200">
+                        <div class="text-4xl mb-4">⚠️</div>
+                        <h3 class="text-xl text-red-600 font-bold mb-2">AI Connection Issue</h3>
+                        <p class="text-gray-600">Please ensure the AI Backend is running (python groq_question_generator.py).</p>
+                        <button onclick="loadQuestions()" class="mt-6 px-6 py-2 bg-sage-green text-white rounded-lg hover:bg-opacity-90">
+                            Retry Generation
+                        </button>
+                    </div>
+                `;
+            }
+        }
+
+        function displayQuestion() {
+            const question = questions[currentQuestionIndex];
+            const container = document.getElementById('questionDisplay');
+
+            if (!question) return;
+
+            // Fix difficulty - handle both string and number formats
+            let difficultyClass = 'medium';
+            let difficultyLabel = 'Medium';
+            const diff = question.difficulty;
+            if (typeof diff === 'string') {
+                difficultyClass = diff.toLowerCase();
+                difficultyLabel = diff.charAt(0).toUpperCase() + diff.slice(1).toLowerCase();
+            } else if (typeof diff === 'number') {
+                const levels = ['easy', 'medium', 'hard'];
+                const labels = ['Easy', 'Medium', 'Hard'];
+                difficultyClass = levels[Math.min(diff - 1, 2)] || 'medium';
+                difficultyLabel = labels[Math.min(diff - 1, 2)] || 'Medium';
+            }
+
+            container.innerHTML = `
+                <div class="question-card p-8 rounded-3xl shadow-2xl border fade-in" style="background: rgba(255,255,255,0.85); backdrop-filter: blur(20px);">
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-sm font-medium text-gray-600 bg-gray-100 px-4 py-2 rounded-full">📝 Question ${currentQuestionIndex + 1} of ${questions.length}</span>
+                        <span class="difficulty-${difficultyClass} px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
+                            ${difficultyLabel}
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-8 leading-relaxed">${question.question}</h3>
+                    <div class="space-y-4" id="optionsContainer">
+                        ${question.type === 'MCQ' ?
+                    question.options.map((option, idx) => {
+                        const optionText = option.substring(3) || option;
+                        return `
+                                    <div class="question-option p-5 rounded-2xl cursor-pointer transition-all flex items-center group ${question.userAnswer === idx ? 'selected' : ''}" 
+                                         onclick="selectOption(this, ${idx})" style="background: rgba(255,255,255,0.6); border: 2px solid rgba(200,200,200,0.3);">
+                                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center mr-4 font-bold text-sm text-gray-500 group-hover:from-green-100 group-hover:to-green-200 group-hover:text-green-700 transition-all">
+                                            ${String.fromCharCode(65 + idx)}
+                                        </div>
+                                        <div class="text-gray-700 font-medium text-lg">${optionText}</div>
+                                    </div>
+                                `}).join('') :
+                    `<div class="mt-4">
+                                <textarea id="textAnswerInput" class="w-full p-4 rounded-2xl border-2 border-gray-200 focus:border-sage-green outline-none h-32 text-lg" placeholder="Type your answer here..." ${question.userAnswer !== null ? 'disabled' : ''}>${question.userTypedAnswer || ''}</textarea>
+                                ${question.userAnswer === null ? `<button onclick="submitTextAnswer()" class="mt-4 px-8 py-3 bg-sage-green text-white rounded-xl hover:bg-opacity-90 transition-all font-bold">Check Answer</button>` : ''}
+                            </div>`
+                }
+                    </div>
+                    
+                    <div id="feedback" class="mt-8 ${question.userAnswer !== null ? '' : 'hidden'} p-6 rounded-2xl border-2" style="backdrop-filter: blur(10px);">
+                        <div class="font-bold flex items-center mb-3">
+                            <span id="feedbackIcon" class="mr-3 text-2xl"></span>
+                            <span id="feedbackMessage" class="text-xl"></span>
+                        </div>
+                        <p id="explanationText" class="text-gray-700 leading-relaxed text-lg"></p>
+                    </div>
+                </div>
+            `;
+
+            if (question.userAnswer !== null) {
+                showFeedbackUI(question.userAnswer);
+            }
+
+            updateNavigation();
+        }
+
+        function selectOption(element, index) {
+            const question = questions[currentQuestionIndex];
+            if (question.userAnswer !== null) return;
+
+            question.userAnswer = index;
+
+            const selectedChar = String.fromCharCode(65 + index);
+            const isCorrect = selectedChar === question.correct_answer;
+
+            if (isCorrect) {
+                score++;
+                document.getElementById('scoreDisplay').textContent = score;
+            }
+
+            showFeedbackUI(index);
+            updateNavigation();
+        }
+
+        function submitTextAnswer() {
+            const question = questions[currentQuestionIndex];
+            const input = document.getElementById('textAnswerInput');
+            if (!input.value.trim()) {
+                alert('Please type an answer first!');
+                return;
+            }
+
+            question.userTypedAnswer = input.value.trim();
+            question.userAnswer = 'TEXT_SUBMITTED'; // Non-null to mark as answered
+
+            // Text answers are always marked as "submitted" - user compares with solution
+            showFeedbackUI(null);
+            updateNavigation();
+        }
+
+        function showFeedbackUI(index) {
+            const question = questions[currentQuestionIndex];
+            const isMCQ = question.type === 'MCQ';
+            const isCorrect = isMCQ ? (String.fromCharCode(65 + index) === question.correct_answer) : true;
+            const feedback = document.getElementById('feedback');
+            const options = document.querySelectorAll('.question-option');
+
+            feedback.classList.remove('hidden');
+            // Remove the box background and border
+            feedback.className = `mt-8 p-6 rounded-3xl transition-all duration-500`;
+            feedback.style.background = 'transparent';
+            feedback.style.border = 'none';
+
+            const feedbackMessage = document.getElementById('feedbackMessage');
+            const feedbackIcon = document.getElementById('feedbackIcon');
+            const explanationText = document.getElementById('explanationText');
+
+            if (isMCQ) {
+                feedbackIcon.innerHTML = isCorrect ?
+                    '<span style="color: #4ade80;">✓</span>' :
+                    '<span style="color: #f87171;">✓</span>'; // User specifically asked for a tick even for wrong
+
+                feedbackMessage.textContent = isCorrect ? 'Correct' : 'Wrong';
+                feedbackMessage.style.color = isCorrect ? '#4ade80' : '#f87171';
+
+                if (!isCorrect) {
+                    explanationText.innerHTML = `<span style="color: #f87171; font-weight: bold;">Incorrect. The correct answer is ${question.correct_answer}.</span><br><br><span style="color: white; opacity: 0.9;"><b>Solution:</b> ${question.explanation}</span>`;
+                } else {
+                    explanationText.innerHTML = `<span style="color: white; opacity: 0.9;"><b>Solution:</b> ${question.explanation}</span>`;
+                }
+            } else {
+                feedbackIcon.innerHTML = '<span style="color: #a855f7;">📝</span>';
+                feedbackMessage.textContent = 'Answer Submitted';
+                feedbackMessage.style.color = 'white';
+                explanationText.innerHTML = `<span style="color: white; opacity: 0.9;"><b>Model Answer:</b> ${question.explanation}</span>`;
+            }
+
+            if (isMCQ && options[index]) {
+                options[index].classList.add(isCorrect ? 'correct-answer' : 'incorrect-answer');
+                if (isCorrect) {
+                    // No heavy background changes on options if they want "normal background", 
+                    // but let's keep a subtle indicator on the card itself
+                    options[index].style.borderColor = '#4ade80';
+                } else {
+                    options[index].style.borderColor = '#f87171';
+                    // Auto-highlight correct answer
+                    options.forEach((opt, idx) => {
+                        if (String.fromCharCode(65 + idx) === question.correct_answer) {
+                            opt.style.borderColor = '#4ade80';
+                        }
+                    });
+                }
+            }
+
+            feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function updateNavigation() {
+            const current = currentQuestionIndex + 1;
+            const total = questions.length;
+            const progress = (current / total) * 100;
+
+            document.getElementById('quizProgress').style.width = `${progress}%`;
+            document.getElementById('currentQuestion').textContent = current;
+
+            const isAnswered = questions[currentQuestionIndex].userAnswer !== null;
+
+            document.getElementById('prevButton').style.display = currentQuestionIndex > 0 ? 'block' : 'none';
+            document.getElementById('nextButton').style.display = (currentQuestionIndex < total - 1) ? 'block' : 'none';
+            document.getElementById('nextButton').disabled = !isAnswered;
+
+            document.getElementById('submitButton').style.display = (currentQuestionIndex === total - 1) ? 'block' : 'none';
+            document.getElementById('submitButton').disabled = !isAnswered;
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                displayQuestion();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                displayQuestion();
+            }
+        }
+
+        function submitQuiz() {
+            const percentage = Math.round((score / questions.length) * 100);
+
+            // UI Switch
+            document.getElementById('quizSection').style.display = 'none';
+            document.getElementById('resultsSection').style.display = 'block';
+            document.getElementById('finalScore').textContent = `${percentage}%`;
+
+            // Save Progress
+            const progressKey = `progress_${selectedClass}_${selectedSubject}_${selectedTopic}`;
+            const progressData = {
+                class: selectedClass,
+                subject: selectedSubject,
+                topic: selectedTopic,
+                score: percentage,
+                timestamp: new Date().toISOString()
+            };
+            localStorage.setItem(progressKey, JSON.stringify(progressData));
+
+            anime({ targets: '#resultsSection', translateY: [30, 0], opacity: [0, 1], duration: 800, easing: 'easeOutCubic' });
+        }
+
+        function restartQuiz() {
+            document.getElementById('resultsSection').style.display = 'none';
+            startQuiz();
+        }
+
+        function backToSelection() {
+            location.reload();
+        }
+
+        // Tab Visibility Protection Removed
+    </script>
+</body>
+
+</html>

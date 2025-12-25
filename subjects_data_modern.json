@@ -1,0 +1,479 @@
+{
+    "metadata": {
+        "version": "2.0",
+        "lastUpdated": "2025-12-18",
+        "description": "Modern NCERT-aligned curriculum data for classes 6-10 with separate science subjects",
+        "languages": [
+            "en",
+            "hi",
+            "regional"
+        ]
+    },
+    "classes": {
+        "6": {
+            "subjects": {
+                "mathematics": {
+                    "name": "Mathematics",
+                    "icon": "📐",
+                    "color": "blue",
+                    "topics": [
+                        {
+                            "id": "m6_1",
+                            "name": "Knowing Our Numbers",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "m6_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "The place value of 7 in the number 3,75,42,816 is:",
+                                    "options": [
+                                        "7 lakhs",
+                                        "70 lakhs",
+                                        "7 crores",
+                                        "70 thousands"
+                                    ],
+                                    "answer": "70 lakhs",
+                                    "solution": "In 3,75,42,816, the digit 7 is in the ten lakhs place. Therefore, its place value is 7 × 10,00,000 = 70,00,000 or 70 lakhs.",
+                                    "hint": "Identify the position of 7 in the number system",
+                                    "tags": [
+                                        "place-value",
+                                        "large-numbers"
+                                    ]
+                                },
+                                {
+                                    "id": "m6_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "How many 6-digit numbers are there in all?",
+                                    "options": [
+                                        "8,99,999",
+                                        "9,00,000",
+                                        "9,99,999",
+                                        "10,00,000"
+                                    ],
+                                    "answer": "9,00,000",
+                                    "solution": "The smallest 6-digit number is 1,00,000 and the largest is 9,99,999. Total = 9,99,999 - 1,00,000 + 1 = 9,00,000",
+                                    "hint": "Find the difference between largest and smallest 6-digit numbers",
+                                    "tags": [
+                                        "counting",
+                                        "number-system"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "biology": {
+                    "name": "Biology",
+                    "icon": "🧬",
+                    "color": "green",
+                    "topics": [
+                        {
+                            "id": "b6_1",
+                            "name": "Diversity in the Living World",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "b6_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Which of the following is NOT a characteristic of living organisms?",
+                                    "options": [
+                                        "Growth",
+                                        "Reproduction",
+                                        "Rusting",
+                                        "Respiration"
+                                    ],
+                                    "answer": "Rusting",
+                                    "solution": "Rusting is a chemical process that occurs in non-living things like iron. Living organisms show growth, reproduction, and respiration as key characteristics.",
+                                    "hint": "Think about processes unique to living things",
+                                    "tags": [
+                                        "characteristics-of-life",
+                                        "classification"
+                                    ]
+                                },
+                                {
+                                    "id": "b6_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "Animals that lay eggs are called:",
+                                    "options": [
+                                        "Viviparous",
+                                        "Oviparous",
+                                        "Ovoviviparous",
+                                        "Mammals"
+                                    ],
+                                    "answer": "Oviparous",
+                                    "solution": "Oviparous animals lay eggs (e.g., birds, reptiles, fish). Viviparous animals give birth to live young (e.g., most mammals).",
+                                    "hint": "Think about how birds and reptiles reproduce",
+                                    "tags": [
+                                        "reproduction",
+                                        "animal-classification"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "b6_2",
+                            "name": "Living Creatures - Cells and Tissues",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "b6_2_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "The basic structural and functional unit of life is:",
+                                    "options": [
+                                        "Tissue",
+                                        "Cell",
+                                        "Organ",
+                                        "Organism"
+                                    ],
+                                    "answer": "Cell",
+                                    "solution": "Cell is the smallest unit of life that can function independently. All living organisms are made up of one or more cells.",
+                                    "hint": "What is the smallest living unit?",
+                                    "tags": [
+                                        "cell-biology",
+                                        "basic-concepts"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "chemistry": {
+                    "name": "Chemistry",
+                    "icon": "⚗️",
+                    "color": "purple",
+                    "topics": [
+                        {
+                            "id": "c6_1",
+                            "name": "Materials Around Us",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "c6_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Which of the following is the hardest natural substance?",
+                                    "options": [
+                                        "Gold",
+                                        "Iron",
+                                        "Diamond",
+                                        "Platinum"
+                                    ],
+                                    "answer": "Diamond",
+                                    "solution": "Diamond is the hardest naturally occurring substance. It is a form of carbon with atoms arranged in a very strong crystal lattice structure.",
+                                    "hint": "Think about precious stones and their properties",
+                                    "tags": [
+                                        "materials",
+                                        "properties"
+                                    ]
+                                },
+                                {
+                                    "id": "c6_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "Which property allows a material to be drawn into wires?",
+                                    "options": [
+                                        "Malleability",
+                                        "Ductility",
+                                        "Brittleness",
+                                        "Hardness"
+                                    ],
+                                    "answer": "Ductility",
+                                    "solution": "Ductility is the property that allows materials (especially metals) to be drawn into thin wires. Malleability allows them to be hammered into sheets.",
+                                    "hint": "Think about how copper wires are made",
+                                    "tags": [
+                                        "material-properties",
+                                        "metals"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c6_2",
+                            "name": "Methods of Separation",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "c6_2_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Which method would you use to separate salt from seawater?",
+                                    "options": [
+                                        "Filtration",
+                                        "Evaporation",
+                                        "Sedimentation",
+                                        "Magnetic separation"
+                                    ],
+                                    "answer": "Evaporation",
+                                    "solution": "Evaporation is used to separate dissolved solids (salt) from liquids (water). When seawater is heated, water evaporates leaving salt behind.",
+                                    "hint": "Think about what happens when water boils",
+                                    "tags": [
+                                        "separation-methods",
+                                        "solutions"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "physics": {
+                    "name": "Physics",
+                    "icon": "⚛️",
+                    "color": "indigo",
+                    "topics": [
+                        {
+                            "id": "p6_1",
+                            "name": "Measurement of Length and Motion",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "p6_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "The SI unit of length is:",
+                                    "options": [
+                                        "Centimeter",
+                                        "Meter",
+                                        "Kilometer",
+                                        "Millimeter"
+                                    ],
+                                    "answer": "Meter",
+                                    "solution": "The International System of Units (SI) defines the meter (m) as the standard unit of length. Other units like cm, km are derived from it.",
+                                    "hint": "Think about the standard international unit",
+                                    "tags": [
+                                        "units",
+                                        "measurement"
+                                    ]
+                                },
+                                {
+                                    "id": "p6_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "If a car travels 60 km in 1 hour, what is its speed in m/s?",
+                                    "options": [
+                                        "16.67 m/s",
+                                        "60 m/s",
+                                        "100 m/s",
+                                        "3.6 m/s"
+                                    ],
+                                    "answer": "16.67 m/s",
+                                    "solution": "Speed = 60 km/h = (60 × 1000 m)/(60 × 60 s) = 60000/3600 = 16.67 m/s. To convert km/h to m/s, multiply by 5/18.",
+                                    "hint": "Convert kilometers to meters and hours to seconds",
+                                    "tags": [
+                                        "speed",
+                                        "unit-conversion"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "p6_2",
+                            "name": "Exploring Magnets",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "p6_2_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Like magnetic poles:",
+                                    "options": [
+                                        "Attract each other",
+                                        "Repel each other",
+                                        "Have no effect",
+                                        "Sometimes attract, sometimes repel"
+                                    ],
+                                    "answer": "Repel each other",
+                                    "solution": "Like poles (N-N or S-S) repel each other, while unlike poles (N-S) attract. This is a fundamental property of magnets.",
+                                    "hint": "Think about what happens when you bring two north poles together",
+                                    "tags": [
+                                        "magnetism",
+                                        "forces"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "7": {
+            "subjects": {
+                "biology": {
+                    "name": "Biology",
+                    "icon": "🧬",
+                    "color": "green",
+                    "topics": [
+                        {
+                            "id": "b7_1",
+                            "name": "Nutrition in Plants",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "b7_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "The process by which plants make their own food using sunlight is called:",
+                                    "options": [
+                                        "Respiration",
+                                        "Photosynthesis",
+                                        "Transpiration",
+                                        "Digestion"
+                                    ],
+                                    "answer": "Photosynthesis",
+                                    "solution": "Photosynthesis is the process where plants use sunlight, carbon dioxide, and water to produce glucose and oxygen. Equation: 6CO₂ + 6H₂O + Light → C₆H₁₂O₆ + 6O₂",
+                                    "hint": "Think about how plants use sunlight",
+                                    "tags": [
+                                        "photosynthesis",
+                                        "plant-nutrition"
+                                    ]
+                                },
+                                {
+                                    "id": "b7_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "Stomata are primarily responsible for:",
+                                    "options": [
+                                        "Photosynthesis",
+                                        "Gas exchange and transpiration",
+                                        "Food storage",
+                                        "Water absorption"
+                                    ],
+                                    "answer": "Gas exchange and transpiration",
+                                    "solution": "Stomata are tiny pores on leaf surfaces that allow gas exchange (CO₂ in, O₂ out) and water vapor release (transpiration). They are surrounded by guard cells that control their opening and closing.",
+                                    "hint": "Think about tiny pores on leaves",
+                                    "tags": [
+                                        "stomata",
+                                        "plant-physiology"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "chemistry": {
+                    "name": "Chemistry",
+                    "icon": "⚗️",
+                    "color": "purple",
+                    "topics": [
+                        {
+                            "id": "c7_1",
+                            "name": "Acids, Bases and Salts",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "c7_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Blue litmus paper turns red in:",
+                                    "options": [
+                                        "Acidic solution",
+                                        "Basic solution",
+                                        "Neutral solution",
+                                        "Salt solution"
+                                    ],
+                                    "answer": "Acidic solution",
+                                    "solution": "Acids turn blue litmus paper red. This is a standard test to identify acidic solutions. Bases turn red litmus paper blue.",
+                                    "hint": "Think about the properties of acids",
+                                    "tags": [
+                                        "acids-bases",
+                                        "indicators"
+                                    ]
+                                },
+                                {
+                                    "id": "c7_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "The pH value of a neutral solution is:",
+                                    "options": [
+                                        "0",
+                                        "7",
+                                        "14",
+                                        "1"
+                                    ],
+                                    "answer": "7",
+                                    "solution": "pH scale ranges from 0-14. pH < 7 indicates acidic, pH = 7 is neutral (like pure water), and pH > 7 indicates basic/alkaline solutions.",
+                                    "hint": "Think about the middle of the pH scale",
+                                    "tags": [
+                                        "pH",
+                                        "neutralization"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "physics": {
+                    "name": "Physics",
+                    "icon": "⚛️",
+                    "color": "indigo",
+                    "topics": [
+                        {
+                            "id": "p7_1",
+                            "name": "Motion and Time",
+                            "difficulty": "medium",
+                            "questions": [
+                                {
+                                    "id": "p7_1_q1",
+                                    "type": "mcq",
+                                    "difficulty": 3,
+                                    "question": "Speed is defined as:",
+                                    "options": [
+                                        "Distance × Time",
+                                        "Distance / Time",
+                                        "Time / Distance",
+                                        "Distance + Time"
+                                    ],
+                                    "answer": "Distance / Time",
+                                    "solution": "Speed = Distance/Time. It measures how fast an object is moving. SI unit is m/s (meters per second).",
+                                    "hint": "Think about the formula for calculating speed",
+                                    "tags": [
+                                        "speed",
+                                        "motion"
+                                    ]
+                                },
+                                {
+                                    "id": "p7_1_q2",
+                                    "type": "mcq",
+                                    "difficulty": 4,
+                                    "question": "A car travels 150 km in 3 hours. What is its average speed?",
+                                    "options": [
+                                        "45 km/h",
+                                        "50 km/h",
+                                        "55 km/h",
+                                        "60 km/h"
+                                    ],
+                                    "answer": "50 km/h",
+                                    "solution": "Average Speed = Total Distance / Total Time = 150 km / 3 hours = 50 km/h",
+                                    "hint": "Use the formula: Speed = Distance/Time",
+                                    "tags": [
+                                        "speed-calculation",
+                                        "problem-solving"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "regional": {
+        "hi": {
+            "interface": {
+                "startTest": "परीक्षा शुरू करें",
+                "selectClass": "अपनी कक्षा चुनें",
+                "selectTopic": "विषय चुनें",
+                "submit": "जमा करें",
+                "next": "अगला",
+                "previous": "पिछला",
+                "score": "अंक",
+                "correct": "सही",
+                "incorrect": "गलत"
+            }
+        }
+    }
+}

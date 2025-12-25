@@ -1,0 +1,972 @@
+{
+  "metadata": {
+    "total_questions": 100,
+    "generator": "ComprehensiveNCERTGenerator v2.0",
+    "grade": 6,
+    "subject": "Science",
+    "question_types": [
+      "mcq",
+      "fill_blank",
+      "short_answer",
+      "true_false"
+    ],
+    "difficulty_levels": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "source": "NCERT Grade 6 Science Textbook"
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "What is the primary function of water?",
+      "options": [
+        "Cannot say",
+        "Maybe",
+        "Yes, it is",
+        "No, it isn't"
+      ],
+      "correct_answer": 2,
+      "explanation": "water is a fundamental concept in Grade 6 Science. Understanding evaporation helps us learn about cycle.",
+      "difficulty": "easy",
+      "topic": "water - evaporation"
+    },
+    {
+      "type": "fill_blank",
+      "question": "water are also known as __________.",
+      "answer": "cycle",
+      "explanation": "The answer is 'cycle' which is related to water and evaporation.",
+      "difficulty": "easy",
+      "topic": "water - evaporation"
+    },
+    {
+      "type": "short_answer",
+      "question": "Describe how water works in nature.",
+      "answer": "water is a basic science concept that involves evaporation. Understanding it helps us learn about cycle and how nature works.",
+      "explanation": "This answer explains the basic concept of water and its relation to evaporation.",
+      "difficulty": "easy",
+      "topic": "water - evaporation"
+    },
+    {
+      "type": "true_false",
+      "question": "water and cycle are the same thing.",
+      "correct_answer": false,
+      "explanation": "This is false because water and cycle are different concepts.",
+      "difficulty": "easy",
+      "topic": "water - evaporation"
+    },
+    {
+      "type": "mcq",
+      "question": "Choose the correct statement about water:",
+      "options": [
+        "Not important",
+        "Very important",
+        "Somewhat important",
+        "Harmful"
+      ],
+      "correct_answer": 1,
+      "explanation": "water is a fundamental concept in Grade 6 Science. Understanding evaporation helps us learn about cycle.",
+      "difficulty": "easy",
+      "topic": "water - evaporation"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The process of atmosphere is called __________.",
+      "answer": "atmosphere",
+      "explanation": "The answer is 'atmosphere' which is related to air and atmosphere.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "short_answer",
+      "question": "What are the key features of air?",
+      "answer": "Key features of air include: 1) It occurs naturally, 2) It involves atmosphere, 3) It is essential for life, 4) It relates to breathing.",
+      "explanation": "This answer explains the basic concept of air and its relation to atmosphere.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "true_false",
+      "question": "All living things need air to survive.",
+      "correct_answer": true,
+      "explanation": "This statement about air and atmosphere needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "mcq",
+      "question": "The air is mainly responsible for:",
+      "options": [
+        "None of these",
+        "Both",
+        "Visible",
+        "Invisible"
+      ],
+      "correct_answer": 2,
+      "explanation": "air is a fundamental concept in Grade 6 Science. Understanding atmosphere helps us learn about breathing.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The air system includes __________.",
+      "answer": "breathing",
+      "explanation": "The answer is 'breathing' which is related to air and atmosphere.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "short_answer",
+      "question": "How does atmosphere help living beings?",
+      "answer": "air is a basic science concept that involves atmosphere. Understanding it helps us learn about breathing and how nature works.",
+      "explanation": "This answer explains the basic concept of air and its relation to atmosphere.",
+      "difficulty": "easy",
+      "topic": "air - atmosphere"
+    },
+    {
+      "type": "true_false",
+      "question": "light is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because light is found in both plants and animals.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes light?",
+      "options": [
+        "Both",
+        "Man-made",
+        "Neither",
+        "Naturally occurring"
+      ],
+      "correct_answer": 3,
+      "explanation": "light is a fundamental concept in Grade 6 Science. Understanding shadows helps us learn about reflection.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of light is __________.",
+      "answer": "light",
+      "explanation": "The answer is 'light' which is related to light and shadows.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of light in daily life?",
+      "answer": "light is very important because it helps in shadows and maintains balance in nature through reflection.",
+      "explanation": "This answer explains the basic concept of light and its relation to shadows.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "true_false",
+      "question": "shadows can occur without light.",
+      "correct_answer": false,
+      "explanation": "This statement about light and shadows needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "mcq",
+      "question": "What is the most important characteristic of light?",
+      "options": [
+        "It helps living things",
+        "It provides energy",
+        "It removes waste",
+        "It protects organs"
+      ],
+      "correct_answer": 1,
+      "explanation": "light is a fundamental concept in Grade 6 Science. Understanding shadows helps us learn about reflection.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The study of light is called __________.",
+      "answer": "shadows",
+      "explanation": "The answer is 'shadows' which is related to light and shadows.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "short_answer",
+      "question": "Describe the relationship between light and reflection.",
+      "answer": "light is a basic science concept that involves shadows. Understanding it helps us learn about reflection and how nature works.",
+      "explanation": "This answer explains the basic concept of light and its relation to shadows.",
+      "difficulty": "easy",
+      "topic": "light - shadows"
+    },
+    {
+      "type": "true_false",
+      "question": "food is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because food is found in both plants and animals.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes food?",
+      "options": [
+        "Not important",
+        "Harmful",
+        "Very important",
+        "Somewhat important"
+      ],
+      "correct_answer": 2,
+      "explanation": "food is a fundamental concept in Grade 6 Science. Understanding nutrition helps us learn about energy.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of food is __________.",
+      "answer": "food",
+      "explanation": "The answer is 'food' which is related to food and nutrition.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of food in daily life?",
+      "answer": "food is very important because it helps in nutrition and maintains balance in nature through energy.",
+      "explanation": "This answer explains the basic concept of food and its relation to nutrition.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "true_false",
+      "question": "nutrition can occur without food.",
+      "correct_answer": false,
+      "explanation": "This statement about food and nutrition needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "mcq",
+      "question": "What is the most important characteristic of food?",
+      "options": [
+        "Very important",
+        "Somewhat important",
+        "Harmful",
+        "Not important"
+      ],
+      "correct_answer": 1,
+      "explanation": "food is a fundamental concept in Grade 6 Science. Understanding nutrition helps us learn about energy.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The study of food is called __________.",
+      "answer": "nutrition",
+      "explanation": "The answer is 'nutrition' which is related to food and nutrition.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "short_answer",
+      "question": "Describe the relationship between food and energy.",
+      "answer": "food is a basic science concept that involves nutrition. Understanding it helps us learn about energy and how nature works.",
+      "explanation": "This answer explains the basic concept of food and its relation to nutrition.",
+      "difficulty": "easy",
+      "topic": "food - nutrition"
+    },
+    {
+      "type": "true_false",
+      "question": "plants is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because plants is found in both plants and animals.",
+      "difficulty": "easy",
+      "topic": "plants - photosynthesis"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes plants?",
+      "options": [
+        "Gas form",
+        "Plasma form",
+        "Solid form",
+        "Liquid form"
+      ],
+      "correct_answer": 2,
+      "explanation": "plants is a fundamental concept in Grade 6 Science. Understanding photosynthesis helps us learn about growth.",
+      "difficulty": "easy",
+      "topic": "plants - photosynthesis"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of plants is __________.",
+      "answer": "plants",
+      "explanation": "The answer is 'plants' which is related to plants and photosynthesis.",
+      "difficulty": "easy",
+      "topic": "plants - photosynthesis"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of plants in daily life?",
+      "answer": "plants is very important because it helps in photosynthesis and maintains balance in nature through growth.",
+      "explanation": "This answer explains the basic concept of plants and its relation to photosynthesis.",
+      "difficulty": "easy",
+      "topic": "plants - photosynthesis"
+    },
+    {
+      "type": "true_false",
+      "question": "motion is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because motion is found in both plants and animals.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes motion?",
+      "options": [
+        "In specific conditions",
+        "Only sometimes",
+        "All the time",
+        "Never"
+      ],
+      "correct_answer": 2,
+      "explanation": "motion is a fundamental concept in Grade 6 Science. Understanding force helps us learn about movement.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of motion is __________.",
+      "answer": "motion",
+      "explanation": "The answer is 'motion' which is related to motion and force.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of motion in daily life?",
+      "answer": "motion is very important because it helps in force and maintains balance in nature through movement.",
+      "explanation": "This answer explains the basic concept of motion and its relation to force.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "true_false",
+      "question": "force can occur without motion.",
+      "correct_answer": false,
+      "explanation": "This statement about motion and force needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "mcq",
+      "question": "What is the most important characteristic of motion?",
+      "options": [
+        "Never true",
+        "Always true",
+        "Sometimes true",
+        "Depends on conditions"
+      ],
+      "correct_answer": 2,
+      "explanation": "motion is a fundamental concept in Grade 6 Science. Understanding force helps us learn about movement.",
+      "difficulty": "easy",
+      "topic": "motion - force"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The process of circulation is called __________.",
+      "answer": "circulation",
+      "explanation": "The answer is 'circulation' which is related to body and circulation.",
+      "difficulty": "easy",
+      "topic": "body - circulation"
+    },
+    {
+      "type": "short_answer",
+      "question": "What are the key features of body?",
+      "answer": "Key features of body include: 1) It occurs naturally, 2) It involves circulation, 3) It is essential for life, 4) It relates to heart.",
+      "explanation": "This answer explains the basic concept of body and its relation to circulation.",
+      "difficulty": "easy",
+      "topic": "body - circulation"
+    },
+    {
+      "type": "true_false",
+      "question": "All living things need body to survive.",
+      "correct_answer": true,
+      "explanation": "This statement about body and circulation needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "body - circulation"
+    },
+    {
+      "type": "mcq",
+      "question": "The body is mainly responsible for:",
+      "options": [
+        "Man-made",
+        "Naturally occurring",
+        "Neither",
+        "Both"
+      ],
+      "correct_answer": 1,
+      "explanation": "body is a fundamental concept in Grade 6 Science. Understanding circulation helps us learn about heart.",
+      "difficulty": "easy",
+      "topic": "body - circulation"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The process of digestion is called __________.",
+      "answer": "digestion",
+      "explanation": "The answer is 'digestion' which is related to animals and digestion.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "short_answer",
+      "question": "What are the key features of animals?",
+      "answer": "Key features of animals include: 1) It occurs naturally, 2) It involves digestion, 3) It is essential for life, 4) It relates to absorption.",
+      "explanation": "This answer explains the basic concept of animals and its relation to digestion.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "true_false",
+      "question": "All living things need animals to survive.",
+      "correct_answer": false,
+      "explanation": "This statement about animals and digestion needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "mcq",
+      "question": "The animals is mainly responsible for:",
+      "options": [
+        "Not important",
+        "Somewhat important",
+        "Very important",
+        "Harmful"
+      ],
+      "correct_answer": 2,
+      "explanation": "animals is a fundamental concept in Grade 6 Science. Understanding digestion helps us learn about absorption.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The animals system includes __________.",
+      "answer": "digestion",
+      "explanation": "The answer is 'digestion' which is related to animals and digestion.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "short_answer",
+      "question": "How does digestion help living beings?",
+      "answer": "animals is a basic science concept that involves digestion. Understanding it helps us learn about absorption and how nature works.",
+      "explanation": "This answer explains the basic concept of animals and its relation to digestion.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "true_false",
+      "question": "animals plays an important role in nature.",
+      "correct_answer": true,
+      "explanation": "This statement about animals and digestion needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "mcq",
+      "question": "What would happen if digestion stopped?",
+      "options": [
+        "In specific conditions",
+        "Never",
+        "All the time",
+        "Only sometimes"
+      ],
+      "correct_answer": 2,
+      "explanation": "animals is a fundamental concept in Grade 6 Science. Understanding digestion helps us learn about absorption.",
+      "difficulty": "easy",
+      "topic": "animals - digestion"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The process of reactions is called __________.",
+      "answer": "reactions",
+      "explanation": "The answer is 'reactions' which is related to changes and reactions.",
+      "difficulty": "easy",
+      "topic": "changes - reactions"
+    },
+    {
+      "type": "short_answer",
+      "question": "What are the key features of changes?",
+      "answer": "Key features of changes include: 1) It occurs naturally, 2) It involves reactions, 3) It is essential for life, 4) It relates to chemical.",
+      "explanation": "This answer explains the basic concept of changes and its relation to reactions.",
+      "difficulty": "easy",
+      "topic": "changes - reactions"
+    },
+    {
+      "type": "true_false",
+      "question": "All living things need changes to survive.",
+      "correct_answer": false,
+      "explanation": "This statement about changes and reactions needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "changes - reactions"
+    },
+    {
+      "type": "mcq",
+      "question": "The changes is mainly responsible for:",
+      "options": [
+        "Sometimes true",
+        "Always true",
+        "Depends on conditions",
+        "Never true"
+      ],
+      "correct_answer": 1,
+      "explanation": "changes is a fundamental concept in Grade 6 Science. Understanding reactions helps us learn about chemical.",
+      "difficulty": "easy",
+      "topic": "changes - reactions"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The changes system includes __________.",
+      "answer": "chemical",
+      "explanation": "The answer is 'chemical' which is related to changes and reactions.",
+      "difficulty": "easy",
+      "topic": "changes - reactions"
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain the process of function in brief.",
+      "answer": "function is a natural process where organ plays an important role. It involves systems and helps living things survive.",
+      "explanation": "This answer explains the basic concept of organ and its relation to function.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "true_false",
+      "question": "The process of function is reversible.",
+      "correct_answer": false,
+      "explanation": "The reversibility of function depends on specific conditions.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "mcq",
+      "question": "What happens when function occurs?",
+      "options": [
+        "Solution",
+        "Compound",
+        "Mixture",
+        "Element"
+      ],
+      "correct_answer": 2,
+      "explanation": "organ is a fundamental concept in Grade 6 Science. Understanding function helps us learn about systems.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "fill_blank",
+      "question": "__________ is essential for function.",
+      "answer": "systems",
+      "explanation": "The answer is 'systems' which is related to organ and function.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "short_answer",
+      "question": "List three characteristics of organ.",
+      "answer": "Key features of organ include: 1) It occurs naturally, 2) It involves function, 3) It is essential for life, 4) It relates to systems.",
+      "explanation": "This answer explains the basic concept of organ and its relation to function.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "true_false",
+      "question": "Scientists have fully understood how organ works.",
+      "correct_answer": false,
+      "explanation": "This statement about organ and function needs careful consideration.",
+      "difficulty": "medium",
+      "topic": "organ - function"
+    },
+    {
+      "type": "mcq",
+      "question": "What is the primary function of cell?",
+      "options": [
+        "Nitrogen gas",
+        "Hydrogen gas",
+        "Carbon dioxide",
+        "Oxygen gas"
+      ],
+      "correct_answer": 3,
+      "explanation": "cell is a fundamental concept in Grade 6 Science. Understanding division helps us learn about organisms.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "fill_blank",
+      "question": "cell are also known as __________.",
+      "answer": "organisms",
+      "explanation": "The answer is 'organisms' which is related to cell and division.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "short_answer",
+      "question": "Describe how cell works in nature.",
+      "answer": "cell is a basic science concept that involves division. Understanding it helps us learn about organisms and how nature works.",
+      "explanation": "This answer explains the basic concept of cell and its relation to division.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "true_false",
+      "question": "cell and organisms are the same thing.",
+      "correct_answer": false,
+      "explanation": "This is false because cell and organisms are different concepts.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "mcq",
+      "question": "Choose the correct statement about cell:",
+      "options": [
+        "Cell wall",
+        "Cell membrane",
+        "Nucleus",
+        "Cytoplasm"
+      ],
+      "correct_answer": 1,
+      "explanation": "cell is a fundamental concept in Grade 6 Science. Understanding division helps us learn about organisms.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "fill_blank",
+      "question": "__________ occurs when division takes place.",
+      "answer": "organisms",
+      "explanation": "The answer is 'organisms' which is related to cell and division.",
+      "difficulty": "medium",
+      "topic": "cell - division"
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain the process of growth in brief.",
+      "answer": "growth is a natural process where development plays an important role. It involves change and helps living things survive.",
+      "explanation": "This answer explains the basic concept of development and its relation to growth.",
+      "difficulty": "hard",
+      "topic": "development - growth"
+    },
+    {
+      "type": "true_false",
+      "question": "The process of growth is reversible.",
+      "correct_answer": true,
+      "explanation": "The reversibility of growth depends on specific conditions.",
+      "difficulty": "hard",
+      "topic": "development - growth"
+    },
+    {
+      "type": "mcq",
+      "question": "What happens when growth occurs?",
+      "options": [
+        "Adiabatic",
+        "Exothermic",
+        "Endothermic",
+        "Isothermal"
+      ],
+      "correct_answer": 2,
+      "explanation": "development is a fundamental concept in Grade 6 Science. Understanding growth helps us learn about change.",
+      "difficulty": "hard",
+      "topic": "development - growth"
+    },
+    {
+      "type": "fill_blank",
+      "question": "__________ is essential for growth.",
+      "answer": "change",
+      "explanation": "The answer is 'change' which is related to development and growth.",
+      "difficulty": "hard",
+      "topic": "development - growth"
+    },
+    {
+      "type": "short_answer",
+      "question": "Explain the process of movement in brief.",
+      "answer": "movement is a natural process where muscles plays an important role. It involves bones and helps living things survive.",
+      "explanation": "This answer explains the basic concept of muscles and its relation to movement.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "true_false",
+      "question": "The process of movement is reversible.",
+      "correct_answer": true,
+      "explanation": "The reversibility of movement depends on specific conditions.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "mcq",
+      "question": "What happens when movement occurs?",
+      "options": [
+        "Chloroplast",
+        "Mitochondria",
+        "Ribosome",
+        "Golgi apparatus"
+      ],
+      "correct_answer": 1,
+      "explanation": "muscles is a fundamental concept in Grade 6 Science. Understanding movement helps us learn about bones.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "fill_blank",
+      "question": "__________ is essential for movement.",
+      "answer": "bones",
+      "explanation": "The answer is 'bones' which is related to muscles and movement.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "short_answer",
+      "question": "List three characteristics of muscles.",
+      "answer": "Key features of muscles include: 1) It occurs naturally, 2) It involves movement, 3) It is essential for life, 4) It relates to bones.",
+      "explanation": "This answer explains the basic concept of muscles and its relation to movement.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "true_false",
+      "question": "Scientists have fully understood how muscles works.",
+      "correct_answer": false,
+      "explanation": "This statement about muscles and movement needs careful consideration.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "mcq",
+      "question": "How does muscles affect bones?",
+      "options": [
+        "Neutral",
+        "Acidic",
+        "Basic",
+        "Amphoteric"
+      ],
+      "correct_answer": 1,
+      "explanation": "muscles is a fundamental concept in Grade 6 Science. Understanding movement helps us learn about bones.",
+      "difficulty": "hard",
+      "topic": "muscles - movement"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The process of transfer is called __________.",
+      "answer": "transfer",
+      "explanation": "The answer is 'transfer' which is related to energy and transfer.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "short_answer",
+      "question": "What are the key features of energy?",
+      "answer": "Key features of energy include: 1) It occurs naturally, 2) It involves transfer, 3) It is essential for life, 4) It relates to conversion.",
+      "explanation": "This answer explains the basic concept of energy and its relation to transfer.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "true_false",
+      "question": "All living things need energy to survive.",
+      "correct_answer": false,
+      "explanation": "This statement about energy and transfer needs careful consideration.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "mcq",
+      "question": "The energy is mainly responsible for:",
+      "options": [
+        "Electrical energy",
+        "Light energy",
+        "Sound energy",
+        "Heat energy"
+      ],
+      "correct_answer": 3,
+      "explanation": "energy is a fundamental concept in Grade 6 Science. Understanding transfer helps us learn about conversion.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The energy system includes __________.",
+      "answer": "transfer",
+      "explanation": "The answer is 'transfer' which is related to energy and transfer.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "short_answer",
+      "question": "How does transfer help living beings?",
+      "answer": "energy is a basic science concept that involves transfer. Understanding it helps us learn about conversion and how nature works.",
+      "explanation": "This answer explains the basic concept of energy and its relation to transfer.",
+      "difficulty": "medium",
+      "topic": "energy - transfer"
+    },
+    {
+      "type": "true_false",
+      "question": "experiment is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because experiment is found in both plants and animals.",
+      "difficulty": "medium",
+      "topic": "experiment - observation"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes experiment?",
+      "options": [
+        "Cell membrane",
+        "Nucleus",
+        "Cell wall",
+        "Cytoplasm"
+      ],
+      "correct_answer": 0,
+      "explanation": "experiment is a fundamental concept in Grade 6 Science. Understanding observation helps us learn about method.",
+      "difficulty": "medium",
+      "topic": "experiment - observation"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of experiment is __________.",
+      "answer": "experiment",
+      "explanation": "The answer is 'experiment' which is related to experiment and observation.",
+      "difficulty": "medium",
+      "topic": "experiment - observation"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of experiment in daily life?",
+      "answer": "experiment is very important because it helps in observation and maintains balance in nature through method.",
+      "explanation": "This answer explains the basic concept of experiment and its relation to observation.",
+      "difficulty": "medium",
+      "topic": "experiment - observation"
+    },
+    {
+      "type": "true_false",
+      "question": "measurement is only found in animals.",
+      "correct_answer": false,
+      "explanation": "This is false because measurement is found in both plants and animals.",
+      "difficulty": "medium",
+      "topic": "measurement - units"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following best describes measurement?",
+      "options": [
+        "Evaporation",
+        "Transpiration",
+        "Precipitation",
+        "Condensation"
+      ],
+      "correct_answer": 0,
+      "explanation": "measurement is a fundamental concept in Grade 6 Science. Understanding units helps us learn about scientific.",
+      "difficulty": "medium",
+      "topic": "measurement - units"
+    },
+    {
+      "type": "fill_blank",
+      "question": "The main component of measurement is __________.",
+      "answer": "measurement",
+      "explanation": "The answer is 'measurement' which is related to measurement and units.",
+      "difficulty": "medium",
+      "topic": "measurement - units"
+    },
+    {
+      "type": "short_answer",
+      "question": "What is the importance of measurement in daily life?",
+      "answer": "measurement is very important because it helps in units and maintains balance in nature through scientific.",
+      "explanation": "This answer explains the basic concept of measurement and its relation to units.",
+      "difficulty": "medium",
+      "topic": "measurement - units"
+    },
+    {
+      "type": "true_false",
+      "question": "units can occur without measurement.",
+      "correct_answer": true,
+      "explanation": "This statement about measurement and units needs careful consideration.",
+      "difficulty": "medium",
+      "topic": "measurement - units"
+    },
+    {
+      "type": "mcq",
+      "question": "What is the primary function of electricity?",
+      "options": [
+        "In specific conditions",
+        "All the time",
+        "Only sometimes",
+        "Never"
+      ],
+      "correct_answer": 1,
+      "explanation": "electricity is a fundamental concept in Grade 6 Science. Understanding circuits helps us learn about current.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "fill_blank",
+      "question": "electricity are also known as __________.",
+      "answer": "electricity",
+      "explanation": "The answer is 'electricity' which is related to electricity and circuits.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "short_answer",
+      "question": "Describe how electricity works in nature.",
+      "answer": "electricity is a basic science concept that involves circuits. Understanding it helps us learn about current and how nature works.",
+      "explanation": "This answer explains the basic concept of electricity and its relation to circuits.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "true_false",
+      "question": "electricity and current are the same thing.",
+      "correct_answer": false,
+      "explanation": "This is false because electricity and current are different concepts.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "mcq",
+      "question": "Choose the correct statement about electricity:",
+      "options": [
+        "Solid form",
+        "Liquid form",
+        "Gas form",
+        "Plasma form"
+      ],
+      "correct_answer": 0,
+      "explanation": "electricity is a fundamental concept in Grade 6 Science. Understanding circuits helps us learn about current.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "fill_blank",
+      "question": "__________ occurs when circuits takes place.",
+      "answer": "current",
+      "explanation": "The answer is 'current' which is related to electricity and circuits.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "short_answer",
+      "question": "What would happen without electricity?",
+      "answer": "electricity is a basic science concept that involves circuits. Understanding it helps us learn about current and how nature works.",
+      "explanation": "This answer explains the basic concept of electricity and its relation to circuits.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    },
+    {
+      "type": "true_false",
+      "question": "The study of electricity is called circuits.",
+      "correct_answer": false,
+      "explanation": "This statement about electricity and circuits needs careful consideration.",
+      "difficulty": "easy",
+      "topic": "electricity - circuits"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - JSON Data Loader</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .test-result {
+            background: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .success {
+            border-left: 4px solid #10b981;
+        }
+
+        .error {
+            border-left: 4px solid #ef4444;
+        }
+
+        pre {
+            background: #f9fafb;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🧪 Gyan Nova - JSON Data Test</h1>
+
+    <div class="test-result">
+        <h2>Test Controls</h2>
+        <button onclick="testLoadJSON()">Load JSON Data</button>
+        <button onclick="testClass9Biology()">Test Class 9 Biology</button>
+        <button onclick="testClass10Chemistry()">Test Class 10 Chemistry</button>
+        <button onclick="window.location.href='learning.html'">Go to Learning Page</button>
+    </div>
+
+    <div id="results"></div>
+
+    <script>
+        async function testLoadJSON() {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '<div class="test-result"><h3>Loading...</h3></div>';
+
+            try {
+                const response = await fetch('complete_science_subjects_data.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                const data = await response.json();
+
+                resultsDiv.innerHTML = `
+                    <div class="test-result success">
+                        <h3>✅ JSON Loaded Successfully!</h3>
+                        <p><strong>Version:</strong> ${data.metadata.version}</p>
+                        <p><strong>Last Updated:</strong> ${data.metadata.lastUpdated}</p>
+                        <p><strong>Total Classes:</strong> ${data.metadata.totalClasses}</p>
+                        <p><strong>Class Range:</strong> ${data.metadata.classRange}</p>
+                        <h4>Available Classes:</h4>
+                        <pre>${JSON.stringify(Object.keys(data.classes), null, 2)}</pre>
+                    </div>
+                `;
+
+                // Show subjects for each class
+                for (let classNum of Object.keys(data.classes)) {
+                    const classData = data.classes[classNum];
+                    const subjects = Object.keys(classData.subjects);
+
+                    let totalQuestions = 0;
+                    subjects.forEach(subject => {
+                        classData.subjects[subject].topics.forEach(topic => {
+                            totalQuestions += topic.questions.length;
+                        });
+                    });
+
+                    resultsDiv.innerHTML += `
+                        <div class="test-result success">
+                            <h3>Class ${classNum}</h3>
+                            <p><strong>Subjects:</strong> ${subjects.join(', ')}</p>
+                            <p><strong>Total Questions:</strong> ${totalQuestions}</p>
+                        </div>
+                    `;
+                }
+
+            } catch (error) {
+                resultsDiv.innerHTML = `
+                    <div class="test-result error">
+                        <h3>❌ Error Loading JSON</h3>
+                        <p><strong>Error:</strong> ${error.message}</p>
+                        <p>Make sure the file 'complete_science_subjects_data.json' exists in the same directory.</p>
+                    </div>
+                `;
+            }
+        }
+
+        async function testClass9Biology() {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '<div class="test-result"><h3>Loading Class 9 Biology...</h3></div>';
+
+            try {
+                const response = await fetch('complete_science_subjects_data.json');
+                const data = await response.json();
+
+                const class9 = data.classes['9'];
+                const biology = class9.subjects['Biology'];
+
+                resultsDiv.innerHTML = `
+                    <div class="test-result success">
+                        <h3>✅ Class 9 Biology Data</h3>
+                        <p><strong>Subject:</strong> ${biology.name} ${biology.icon}</p>
+                        <p><strong>Color:</strong> ${biology.color}</p>
+                        <p><strong>Total Topics:</strong> ${biology.topics.length}</p>
+                        <h4>Topics:</h4>
+                        <ul>
+                            ${biology.topics.map(topic => `
+                                <li><strong>${topic.name}</strong> - ${topic.questions.length} questions (Difficulty: ${topic.difficulty})</li>
+                            `).join('')}
+                        </ul>
+                        <h4>Sample Question from "${biology.topics[0].name}":</h4>
+                        <pre>${JSON.stringify(biology.topics[0].questions[0], null, 2)}</pre>
+                    </div>
+                `;
+
+            } catch (error) {
+                resultsDiv.innerHTML = `
+                    <div class="test-result error">
+                        <h3>❌ Error</h3>
+                        <p>${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+
+        async function testClass10Chemistry() {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '<div class="test-result"><h3>Loading Class 10 Chemistry...</h3></div>';
+
+            try {
+                const response = await fetch('complete_science_subjects_data.json');
+                const data = await response.json();
+
+                const class10 = data.classes['10'];
+                const chemistry = class10.subjects['Chemistry'];
+
+                resultsDiv.innerHTML = `
+                    <div class="test-result success">
+                        <h3>✅ Class 10 Chemistry Data</h3>
+                        <p><strong>Subject:</strong> ${chemistry.name} ${chemistry.icon}</p>
+                        <p><strong>Color:</strong> ${chemistry.color}</p>
+                        <p><strong>Total Topics:</strong> ${chemistry.topics.length}</p>
+                        <h4>Topics:</h4>
+                        <ul>
+                            ${chemistry.topics.map(topic => `
+                                <li><strong>${topic.name}</strong> - ${topic.questions.length} questions</li>
+                            `).join('')}
+                        </ul>
+                        <h4>Sample Question from "${chemistry.topics[0].name}":</h4>
+                        <pre>${JSON.stringify(chemistry.topics[0].questions[0], null, 2)}</pre>
+                    </div>
+                `;
+
+            } catch (error) {
+                resultsDiv.innerHTML = `
+                    <div class="test-result error">
+                        <h3>❌ Error</h3>
+                        <p>${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Auto-load on page load
+        window.addEventListener('DOMContentLoaded', testLoadJSON);
+    </script>
+</body>
+
+</html>

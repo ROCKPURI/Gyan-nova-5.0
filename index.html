@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GyanNova - Adaptive Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://unpkg.com/splitting@1.0.6/dist/splitting.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/splitting@1.0.6/dist/splitting.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="glass-theme.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <img src="logo.png" alt="GyanNova Logo" class="w-12 h-12 rounded-xl">
+                    <span class="text-2xl font-bold text-white">GyanNova</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-white/70 hover:text-white transition-colors font-medium">Home</a>
+                    <a href="#subjects"
+                        class="text-white/70 hover:text-white transition-colors font-medium">Subjects</a>
+
+                    <a href="dashboard.html" class="btn-primary px-6 py-2 rounded-full font-medium">Dashboard</a>
+                </div>
+                <button class="md:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center relative">
+        <div class="floating-elements">
+            <div class="floating-shape" style="top: 20%; left: 10%; font-size: 4rem;">📐</div>
+            <div class="floating-shape" style="top: 60%; right: 15%; font-size: 3rem;">🔬</div>
+            <div class="floating-shape" style="top: 30%; right: 20%; font-size: 3.5rem;">📚</div>
+            <div class="floating-shape" style="top: 70%; left: 20%; font-size: 2.5rem;">🌍</div>
+            <div class="floating-shape" style="top: 40%; left: 80%; font-size: 3rem;">📖</div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Modern Glassmorphism Card -->
+                <div class="glass-card p-10 shadow-2xl">
+                    <h1 class="text-5xl lg:text-7xl font-bold mb-6 leading-tight text-white drop-shadow-2xl">
+                        <span class="typewriter"></span>
+                    </h1>
+                    <p class="text-xl lg:text-2xl text-white/90 mb-8 leading-relaxed drop-shadow-md">
+                        Experience personalized learning that adapts to your unique needs.
+                        Our AI-powered platform identifies your weaknesses and creates custom learning paths
+                        to help you excel in Mathematics, Science, English, Social Studies, and Hindi.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="startDiagnostic()"
+                            class="btn-primary px-8 py-4 rounded-full text-lg font-semibold shadow-xl hover:shadow-2xl">
+                            🚀 Start Your Journey
+                        </button>
+                        <button onclick="scrollToSubjects()"
+                            class="px-8 py-4 rounded-full text-lg font-semibold bg-white/5 backdrop-blur-md text-white border border-white/20 hover:bg-white/10 transition-all shadow-lg">
+                            📚 Explore Subjects
+                        </button>
+                    </div>
+
+                    <!-- Stats Row -->
+                    <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-white/20">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white">5000+</div>
+                            <div class="text-sm text-white/80">Questions</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white">5</div>
+                            <div class="text-sm text-white/80">Subjects</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white">AI</div>
+                            <div class="text-sm text-white/80">Powered</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image showcase on right -->
+                <!-- Image showcase on right -->
+                <div class="relative hidden lg:block">
+                    <div class="relative backdrop-blur-lg bg-white/5 border border-white/10 rounded-3xl p-8 shadow-2xl">
+                        <img src="hero_mathematical.png" alt="Mathematical Learning"
+                            class="w-full h-auto rounded-2xl shadow-xl opacity-80">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Subjects Section -->
+    <section id="subjects" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    Choose Your Learning Path
+                </h2>
+                <p class="text-xl text-white/60 max-w-3xl mx-auto">
+                    Select a subject to begin your personalized learning journey.
+                    Our AI will assess your current level and create a custom path just for you.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Mathematics -->
+                <div class="subject-card math-card p-8 rounded-2xl cursor-pointer"
+                    onclick="selectSubject('mathematics')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-sage-green to-green-600 rounded-2xl flex items-center justify-center text-4xl">
+                            📐
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Mathematics</h3>
+                        <p class="text-white/60 mb-6">Master algebra, geometry, calculus and more with step-by-step
+                            guidance</p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Classes 6-10</span>
+                            <span>5000+ Problems</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science -->
+                <div class="subject-card science-card p-8 rounded-2xl cursor-pointer"
+                    onclick="selectSubject('science')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-terracotta to-orange-500 rounded-2xl flex items-center justify-center text-4xl">
+                            🔬
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Science</h3>
+                        <p class="text-white/60 mb-6">Explore physics, chemistry, biology with interactive experiments
+                        </p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Classes 6-10</span>
+                            <span>3000+ Problems</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 78%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- English -->
+                <div class="subject-card english-card p-8 rounded-2xl cursor-pointer"
+                    onclick="selectSubject('english')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-gold to-yellow-500 rounded-2xl flex items-center justify-center text-4xl">
+                            📚
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">English</h3>
+                        <p class="text-white/60 mb-6">Improve grammar, vocabulary, and writing skills with AI feedback
+                        </p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Classes 6-10</span>
+                            <span>2500+ Problems</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 82%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Studies -->
+                <div class="subject-card social-card p-8 rounded-2xl cursor-pointer"
+                    onclick="selectSubject('social_studies')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-slate-blue to-blue-600 rounded-2xl flex items-center justify-center text-4xl">
+                            🌍
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Social Studies</h3>
+                        <p class="text-white/60 mb-6">Discover history, geography, and civics through interactive
+                            lessons</p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Classes 6-10</span>
+                            <span>2000+ Problems</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hindi -->
+                <div class="subject-card hindi-card p-8 rounded-2xl cursor-pointer" onclick="selectSubject('hindi')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-coral to-pink-500 rounded-2xl flex items-center justify-center text-4xl">
+                            📖
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Hindi</h3>
+                        <p class="text-white/60 mb-6">Master Hindi grammar, literature, and creative writing</p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Classes 6-10</span>
+                            <span>2200+ Problems</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 80%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- All Subjects -->
+                <div class="subject-card p-8 rounded-2xl cursor-pointer border-neon-purple border shadow-neon-purple shadow-lg"
+                    onclick="selectSubject('all')">
+                    <div class="text-center">
+                        <div
+                            class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-purple-500 to-indigo-600 rounded-2xl flex items-center justify-center text-4xl shadow-purple-500/50 shadow-xl">
+                            🎯
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-white">All Subjects</h3>
+                        <p class="text-white/60 mb-6">Take a comprehensive assessment across all subjects to identify
+                            your strengths and weaknesses</p>
+                        <div class="flex justify-between text-sm text-white/40 mb-4">
+                            <span>Complete Assessment</span>
+                            <span>30 minutes</span>
+                        </div>
+                        <div class="w-full progress-bar h-2">
+                            <div class="progress-fill h-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="flex items-center justify-center space-x-2 mb-6">
+                    <img src="logo.png" alt="GyanNova Logo" class="w-12 h-12 rounded-xl">
+                    <span class="text-2xl font-bold text-white">GyanNova</span>
+                </div>
+                <p class="text-white/60 mb-6 font-light">Empowering students through personalized AI-driven education
+                </p>
+                <div class="text-sm text-white/40 flex flex-col items-center gap-2">
+                    <span>© 2024 GyanNova. Transforming education, one student at a time.</span>
+                    <span class="text-xs tracking-widest uppercase opacity-50">Made by Indian students for Indian
+                        students</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

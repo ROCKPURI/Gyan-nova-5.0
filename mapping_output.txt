@@ -1,0 +1,367 @@
+window.CLASS_DATA_MAPPING = {
+  "6": {
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Social Studies",
+      "Hindi"
+    ],
+    "topics": {
+      "Mathematics": [
+        "Integers",
+        "Fractions",
+        "Decimals",
+        "Data Handling",
+        "Mensuration",
+        "Algebra",
+        "Ratio and Proportion",
+        "Symmetry",
+        "Practical Geometry"
+      ],
+      "Science": [
+        "Food: Where Does It Come From?",
+        "Components of Food",
+        "Fibre to Fabric",
+        "Sorting Materials Into Groups",
+        "Separation of Substances",
+        "Changes Around Us",
+        "Getting to Know Plants",
+        "Body Movements",
+        "The Living Organisms",
+        "Motion and Measurement",
+        "Light, Shadows and Reflections",
+        "Electricity and Circuits",
+        "Fun with Magnets",
+        "Water",
+        "Air Around Us"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Grammar - Nouns",
+        "Grammar - Verbs",
+        "Grammar - Adjectives",
+        "Grammar - Tenses",
+        "Writing Skills",
+        "Vocabulary",
+        "Pronunciation"
+      ],
+      "Social Studies": [
+        "What, Where, How and When?",
+        "On the Trial of the Earliest People",
+        "From Gathering to Growing Food",
+        "In the Earliest Cities",
+        "What Books and Burials Tell Us",
+        "Kingdoms, Kings and an Early Republic",
+        "New Questions and Ideas",
+        "Ashoka, the Emperor Who Gave Up War",
+        "Vital Villages, Thriving Towns",
+        "Traders, Kings and Pilgrims",
+        "New Empires and Kingdoms",
+        "Buildings, Paintings and Books"
+      ],
+      "Hindi": [
+        "व्याकरण - संज्ञा",
+        "व्याकरण - क्रिया",
+        "व्याकरण - विशेषण",
+        "पठन कौशल",
+        "लेखन कौशल",
+        "शब्दावली",
+        "उच्चारण"
+      ]
+    }
+  },
+  "7": {
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Social Studies",
+      "Hindi"
+    ],
+    "topics": {
+      "Mathematics": [
+        "Integers",
+        "Fractions and Decimals",
+        "Data Handling",
+        "Simple Equations",
+        "Lines and Angles",
+        "Triangles",
+        "Congruence",
+        "Comparing Quantities",
+        "Rational Numbers",
+        "Practical Geometry",
+        "Perimeter and Area",
+        "Algebraic Expressions",
+        "Exponents and Powers"
+      ],
+      "Science": [
+        "Nutrition in Plants",
+        "Nutrition in Animals",
+        "Fibre to Fabric",
+        "Heat",
+        "Acids, Bases and Salts",
+        "Physical and Chemical Changes",
+        "Weather, Climate and Adaptations",
+        "Winds, Storms and Cyclones",
+        "Soil",
+        "Respiration in Organisms",
+        "Transportation in Animals and Plants",
+        "Reproduction in Plants",
+        "Motion and Time",
+        "Electric Current and Its Effects",
+        "Light",
+        "Water: A Precious Resource",
+        "Forests: Our Lifeline",
+        "Wastewater Story"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Grammar - Parts of Speech",
+        "Grammar - Tenses",
+        "Grammar - Active and Passive Voice",
+        "Writing Skills",
+        "Literature",
+        "Vocabulary Development"
+      ],
+      "Social Studies": [
+        "Tracing Changes Through a Thousand Years",
+        "New Kings and Kingdoms",
+        "The Delhi Sultans",
+        "The Mughal Empire",
+        "Rulers and Buildings",
+        "Towns, Traders and Craftspersons",
+        "Tribes, Nomads and Settled Communities",
+        "Devotional Paths to the Divine",
+        "The Making of Regional Cultures",
+        "Eighteenth-Century Political Formations"
+      ],
+      "Hindi": [
+        "व्याकरण - पूर्वसर्ग और संयोजक",
+        "व्याकरण - कारक",
+        "पठन और लेखन कौशल",
+        "साहित्य",
+        "शब्दावली विकास"
+      ]
+    }
+  },
+  "8": {
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Social Studies",
+      "Hindi"
+    ],
+    "topics": {
+      "Mathematics": [
+        "Rational Numbers",
+        "Linear Equations",
+        "Quadrilaterals",
+        "Practical Geometry",
+        "Data Handling",
+        "Squares and Square Roots",
+        "Cubes and Cube Roots",
+        "Comparing Quantities",
+        "Algebraic Expressions",
+        "Mensuration",
+        "Exponents and Powers",
+        "Direct and Inverse Proportions",
+        "Factorisation"
+      ],
+      "Science": [
+        "Crop Production and Management",
+        "Microorganisms",
+        "Synthetic Fibres and Plastics",
+        "Materials: Metals and Non-metals",
+        "Coal and Petroleum",
+        "Combustion and Flame",
+        "Conservation of Plants and Animals",
+        "Cell Structure and Functions",
+        "Reproduction in Animals",
+        "Reaching the Age of Adolescence",
+        "Force and Pressure",
+        "Friction",
+        "Sound",
+        "Chemical Effects of Electric Current",
+        "Some Natural Phenomena",
+        "Light",
+        "Stars and the Solar System",
+        "Pollution of Air and Water"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Advanced Grammar",
+        "Writing Skills",
+        "Literature Analysis",
+        "Creative Writing",
+        "Vocabulary Enhancement",
+        "Communication Skills"
+      ],
+      "Social Studies": [
+        "How, When and Where",
+        "From Trade to Territory",
+        "Ruling the Countryside",
+        "Tribals, Dikus and the Vision of a Golden Age",
+        "When People Rebel",
+        "Colonialism and the City",
+        "Weavers, Iron Smelters and Factory Owners",
+        "Civilising the Native, Educating the Nation",
+        "Women, Caste and Reform",
+        "The Changing World of Visual Arts",
+        "The Making of the National Movement",
+        "India After Independence"
+      ],
+      "Hindi": [
+        "व्याकरण - अलंकार",
+        "व्याकरण - समास",
+        "पठन कौशल",
+        "लेखन कौशल",
+        "साहित्य अध्ययन",
+        "रचनात्मक लेखन"
+      ]
+    }
+  },
+  "9": {
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Social Studies",
+      "Hindi"
+    ],
+    "topics": {
+      "Mathematics": [
+        "Number Systems",
+        "Polynomials",
+        "Coordinate Geometry",
+        "Linear Equations",
+        "Euclid's Geometry",
+        "Lines and Angles",
+        "Triangles",
+        "Quadrilaterals",
+        "Areas of Parallelograms",
+        "Circles",
+        "Constructions",
+        "Heron's Formula",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ],
+      "Science": [
+        "Matter in Our Surroundings",
+        "Is Matter Around Us Pure?",
+        "Atoms and Molecules",
+        "Structure of the Atom",
+        "The Fundamental Unit of Life",
+        "Tissues",
+        "Diversity in Living Organisms",
+        "Motion",
+        "Force and Laws of Motion",
+        "Gravitation",
+        "Work and Energy",
+        "Sound",
+        "Why Do We Fall Ill?",
+        "Natural Resources",
+        "Improvement in Food Resources"
+      ],
+      "English": [
+        "Reading Skills",
+        "Advanced Grammar",
+        "Writing Techniques",
+        "Literature",
+        "Poetry Analysis",
+        "Essay Writing",
+        "Debate and Discussion"
+      ],
+      "Social Studies": [
+        "The French Revolution",
+        "Socialism in Europe and the Russian Revolution",
+        "Nazism and the Rise of Hitler",
+        "Forest Society and Colonialism",
+        "Pastoralists in the Modern World",
+        "Peasants and Farmers",
+        "History and Sport: The Story of Cricket",
+        "Clothing: A Social History"
+      ],
+      "Hindi": [
+        "व्याकरण - संधि और समास",
+        "पठन कौशल",
+        "लेखन कौशल",
+        "साहित्य",
+        "निबंध लेखन",
+        "कविता विश्लेषण"
+      ]
+    }
+  },
+  "10": {
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Social Studies",
+      "Hindi"
+    ],
+    "topics": {
+      "Mathematics": [
+        "Real Numbers",
+        "Polynomials",
+        "Linear Equations",
+        "Quadratic Equations",
+        "Arithmetic Progressions",
+        "Triangles",
+        "Coordinate Geometry",
+        "Trigonometry",
+        "Circles",
+        "Constructions",
+        "Areas Related to Circles",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ],
+      "Science": [
+        "Chemical Reactions and Equations",
+        "Acids, Bases and Salts",
+        "Metals and Non-metals",
+        "Carbon and Its Compounds",
+        "Periodic Classification of Elements",
+        "Life Processes",
+        "Control and Coordination",
+        "How Do Organisms Reproduce?",
+        "Heredity and Evolution",
+        "Light: Reflection and Refraction",
+        "The Human Eye and Colourful World",
+        "Electricity",
+        "Magnetic Effects of Electric Current",
+        "Sources of Energy",
+        "Our Environment",
+        "Management of Natural Resources"
+      ],
+      "English": [
+        "Literature Analysis",
+        "Creative Writing",
+        "Grammar Mastery",
+        "Essay Writing",
+        "Poetry",
+        "Drama",
+        "Advanced Reading Comprehension"
+      ],
+      "Social Studies": [
+        "The Rise of Nationalism in Europe",
+        "Nationalism in India",
+        "The Making of a Global World",
+        "The Age of Industrialisation",
+        "Print Culture and the Modern World",
+        "Novels, Society and History"
+      ],
+      "Hindi": [
+        "व्याकरण मastery",
+        "साहित्य विश्लेषण",
+        "निबंध लेखन",
+        "कहानी लेखन",
+        "पत्र लेखन",
+        "कविता और नाटक"
+      ]
+    }
+  }
+};

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phi-3.5 Test Playground</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body class="p-8">
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <div class="bg-white rounded-2xl shadow-2xl p-8 mb-6">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">🤖 Phi-3.5 Test Playground</h1>
+            <p class="text-gray-600">Test if Phi-3.5 AI is working correctly</p>
+        </div>
+
+        <!-- Test 1: Backend Health Check -->
+        <div class="bg-white rounded-2xl shadow-xl p-6 mb-6">
+            <h2 class="text-2xl font-bold mb-4">Test 1: Backend Health Check</h2>
+            <button onclick="testHealth()"
+                class="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 font-semibold">
+                Check Backend Health
+            </button>
+            <div id="healthResult" class="mt-4"></div>
+        </div>
+
+        <!-- Test 2: Generate Single Question -->
+        <div class="bg-white rounded-2xl shadow-xl p-6 mb-6">
+            <h2 class="text-2xl font-bold mb-4">Test 2: Generate Single Question</h2>
+            <div class="mb-4">
+                <label class="block text-sm font-semibold mb-2">Topic:</label>
+                <input type="text" id="topic" value="Linear Equations"
+                    class="w-full border-2 border-gray-300 rounded-lg px-4 py-2">
+            </div>
+            <div class="mb-4">
+                <label class="block text-sm font-semibold mb-2">Grade:</label>
+                <input type="number" id="grade" value="8" class="w-full border-2 border-gray-300 rounded-lg px-4 py-2">
+            </div>
+            <button onclick="testSingleQuestion()"
+                class="bg-green-500 text-white px-6 py-3 rounded-lg hover:bg-green-600 font-semibold">
+                Generate Question
+            </button>
+            <div id="questionResult" class="mt-4"></div>
+        </div>
+
+        <!-- Test 3: Generate Quiz (5 Questions) -->
+        <div class="bg-white rounded-2xl shadow-xl p-6 mb-6">
+            <h2 class="text-2xl font-bold mb-4">Test 3: Generate Full Quiz</h2>
+            <button onclick="testQuiz()"
+                class="bg-purple-500 text-white px-6 py-3 rounded-lg hover:bg-purple-600 font-semibold">
+                Generate 5 Questions
+            </button>
+            <div id="quizResult" class="mt-4"></div>
+        </div>
+
+        <!-- Test 4: Direct Ollama Test -->
+        <div class="bg-white rounded-2xl shadow-xl p-6">
+            <h2 class="text-2xl font-bold mb-4">Test 4: Check Ollama Models</h2>
+            <button onclick="checkOllama()"
+                class="bg-orange-500 text-white px-6 py-3 rounded-lg hover:bg-orange-600 font-semibold">
+                Check Ollama
+            </button>
+            <div id="ollamaResult" class="mt-4"></div>
+        </div>
+    </div>
+
+    <script>
+        // Test 1: Health Check
+        async function testHealth() {
+            const result = document.getElementById('healthResult');
+            result.innerHTML = '<div class="spinner mx-auto"></div>';
+
+            try {
+                const response = await fetch('http://localhost:5001/api/health');
+                const data = await response.json();
+
+                result.innerHTML = `
+                    <div class="bg-green-50 border-2 border-green-500 rounded-lg p-4">
+                        <h3 class="font-bold text-green-800 text-xl mb-2">✅ Backend is Running!</h3>
+                        <pre class="bg-white p-4 rounded mt-2 overflow-auto">${JSON.stringify(data, null, 2)}</pre>
+                    </div>
+                `;
+            } catch (error) {
+                result.innerHTML = `
+                    <div class="bg-red-50 border-2 border-red-500 rounded-lg p-4">
+                        <h3 class="font-bold text-red-800 text-xl mb-2">❌ Backend Not Running!</h3>
+                        <p class="text-red-600">Error: ${error.message}</p>
+                        <p class="mt-2 text-sm">Make sure to run: <code class="bg-gray-200 px-2 py-1 rounded">python live_question_generator.py</code></p>
+                    </div>
+                `;
+            }
+        }
+
+        // Test 2: Single Question
+        async function testSingleQuestion() {
+            const result = document.getElementById('questionResult');
+            const topic = document.getElementById('topic').value;
+            const grade = document.getElementById('grade').value;
+
+            result.innerHTML = '<div class="spinner mx-auto"></div><p class="text-center mt-2">Generating question with Phi-3.5...</p>';
+
+            const startTime = Date.now();
+
+            try {
+                const response = await fetch('http://localhost:5001/api/generate-question', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        topic: topic,
+                        grade: parseInt(grade),
+                        difficulty: 'medium',
+                        question_number: 1
+                    })
+                });
+
+                const data = await response.json();
+                const endTime = Date.now();
+                const duration = ((endTime - startTime) / 1000).toFixed(2);
+
+                result.innerHTML = `
+                    <div class="bg-green-50 border-2 border-green-500 rounded-lg p-4">
+                        <h3 class="font-bold text-green-800 text-xl mb-2">✅ Question Generated!</h3>
+                        <p class="text-sm text-gray-600 mb-4">Time taken: ${duration} seconds ⚡</p>
+                        <div class="bg-white p-4 rounded">
+                            <p class="font-bold mb-2">${data.question}</p>
+                            <ul class="space-y-1">
+                                ${data.options.map(opt => `<li class="text-sm">${opt}</li>`).join('')}
+                            </ul>
+                            <p class="mt-3 text-sm"><strong>Correct:</strong> ${data.correct_answer}</p>
+                            <p class="mt-2 text-sm text-gray-600">${data.explanation}</p>
+                        </div>
+                    </div>
+                `;
+            } catch (error) {
+                result.innerHTML = `
+                    <div class="bg-red-50 border-2 border-red-500 rounded-lg p-4">
+                        <h3 class="font-bold text-red-800 text-xl mb-2">❌ Failed!</h3>
+                        <p class="text-red-600">Error: ${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Test 3: Full Quiz
+        async function testQuiz() {
+            const result = document.getElementById('quizResult');
+            result.innerHTML = '<div class="spinner mx-auto"></div><p class="text-center mt-2">Generating 5 questions with Phi-3.5...</p>';
+
+            const startTime = Date.now();
+
+            try {
+                const response = await fetch('http://localhost:5001/api/generate-quiz', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        topic: 'Linear Equations in One Variable',
+                        grade: 8,
+                        num_questions: 5,
+                        difficulty: 'mixed'
+                    })
+                });
+
+                const data = await response.json();
+                const endTime = Date.now();
+                const duration = ((endTime - startTime) / 1000).toFixed(2);
+
+                result.innerHTML = `
+                    <div class="bg-green-50 border-2 border-green-500 rounded-lg p-4">
+                        <h3 class="font-bold text-green-800 text-xl mb-2">✅ Quiz Generated!</h3>
+                        <p class="text-sm text-gray-600 mb-4">Time taken: ${duration} seconds ⚡</p>
+                        <p class="text-sm mb-4">Generated ${data.questions.length} questions</p>
+                        <div class="space-y-4">
+                            ${data.questions.map((q, i) => `
+                                <div class="bg-white p-4 rounded">
+                                    <p class="font-bold mb-2">${i + 1}. ${q.question}</p>
+                                    <ul class="space-y-1 text-sm">
+                                        ${q.options.map(opt => `<li>${opt}</li>`).join('')}
+                                    </ul>
+                                    <p class="mt-2 text-sm text-green-600"><strong>Answer:</strong> ${q.correct_answer}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            } catch (error) {
+                result.innerHTML = `
+                    <div class="bg-red-50 border-2 border-red-500 rounded-lg p-4">
+                        <h3 class="font-bold text-red-800 text-xl mb-2">❌ Failed!</h3>
+                        <p class="text-red-600">Error: ${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Test 4: Check Ollama
+        async function checkOllama() {
+            const result = document.getElementById('ollamaResult');
+            result.innerHTML = `
+                <div class="bg-blue-50 border-2 border-blue-500 rounded-lg p-4">
+                    <h3 class="font-bold text-blue-800 text-xl mb-2">ℹ️ Manual Check Required</h3>
+                    <p class="mb-2">Open a terminal and run:</p>
+                    <code class="bg-gray-800 text-white px-4 py-2 rounded block mb-4">ollama list</code>
+                    <p class="mb-2">You should see <strong>phi3.5</strong> in the list.</p>
+                    <p class="mt-4">To test directly:</p>
+                    <code class="bg-gray-800 text-white px-4 py-2 rounded block">ollama run phi3.5 "Generate a simple math question"</code>
+                </div>
+            `;
+        }
+
+        // Auto-run health check on load
+        window.onload = function () {
+            testHealth();
+        };
+    </script>
+</body>
+
+</html>

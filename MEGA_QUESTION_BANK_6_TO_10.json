@@ -1,0 +1,2724 @@
+{
+  "6": {
+    "Science": [
+      {
+        "question": "Why do we need to separate different components of a mixture?",
+        "chapter": "The Wonderful World of Science",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is winnowing? Where is it used?",
+        "chapter": "The Wonderful World of Science",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How will you separate husk or dirt particles from a given sample of pulses before cooking?",
+        "chapter": "The Wonderful World of Science",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is sieving? Where is it used?",
+        "chapter": "The Wonderful World of Science",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How will you separate sand and water from their mixture?",
+        "chapter": "The Wonderful World of Science",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know if you have seen any other example of separation.",
+        "chapter": "The Wonderful World of Science",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho wants to know why we need to separate substances.",
+        "chapter": "The Wonderful World of Science",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is a habitat?",
+        "chapter": "Diversity in the Living World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How are cactus adapted to survive in a desert?",
+        "chapter": "Diversity in the Living World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The presence of specific features, which enable a plant or an animal to live in a particular habitat, is called _____.",
+        "chapter": "Diversity in the Living World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What do you find in the surroundings of your school?",
+        "chapter": "Diversity in the Living World",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can you tell which are the living things and which are non-living things?",
+        "chapter": "Diversity in the Living World",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Differentiate between a taproot and a fibrous root with examples.",
+        "chapter": "Diversity in the Living World",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How is a camel adapted to survive in a desert?",
+        "chapter": "Diversity in the Living World",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Classify Tomato, Mango, Rose, and Lemon into Herb, Shrub, or Tree.",
+        "chapter": "Diversity in the Living World",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name the major nutrients in our food.",
+        "chapter": "Mindful Eating: A Path to a Healthy Body",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name the following: (a) The nutrients which mainly give energy to our body.",
+        "chapter": "Mindful Eating: A Path to a Healthy Body",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name two foods each rich in: (a) Fats (b) Starch (c) Dietary fibre (d) Protein",
+        "chapter": "Mindful Eating: A Path to a Healthy Body",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Do all foods contain all these nutrients?",
+        "chapter": "Mindful Eating: A Path to a Healthy Body",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What do various nutrients do for our body?",
+        "chapter": "Mindful Eating: A Path to a Healthy Body",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Artificial magnets are made in different shapes such as __________, __________ and __________.",
+        "chapter": "Exploring Magnets",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "State whether the following statements are true or false.",
+        "chapter": "Exploring Magnets",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Where are poles of a bar magnet located?",
+        "chapter": "Exploring Magnets",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can you separate iron filings from soil?",
+        "chapter": "Exploring Magnets",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Do you think this is a magic?",
+        "chapter": "Exploring Magnets",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples each, of modes of transport used on land, water and air.",
+        "chapter": "Measurement of Length and Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) One metre is __________ cm.",
+        "chapter": "Measurement of Length and Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why can a pace or a footstep not be used as a standard unit of length?",
+        "chapter": "Measurement of Length and Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How wide is this desk?",
+        "chapter": "Measurement of Length and Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How far is it from your home to school?",
+        "chapter": "Measurement of Length and Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name five objects which can be made from wood.",
+        "chapter": "Materials Around Us",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Select those objects from the following which shine: Glass bowl, plastic toy, steel spoon, cotton shirt.",
+        "chapter": "Materials Around Us",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Match the objects given below with the materials from which they could be made.",
+        "chapter": "Materials Around Us",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are these objects made of?",
+        "chapter": "Materials Around Us",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Is this water pure?",
+        "chapter": "Materials Around Us",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "State similarities and differences between the laboratory thermometer and the clinical thermometer.",
+        "chapter": "Temperature and its Measurement",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples each of conductors and insulators of heat.",
+        "chapter": "Temperature and its Measurement",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The hotness of an object is determined by its __________.",
+        "chapter": "Temperature and its Measurement",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Is the handle of a pressure cooker a conductor or an insulator?",
+        "chapter": "Temperature and its Measurement",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why do we wear woollen clothes in winter?",
+        "chapter": "Temperature and its Measurement",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The process of changing of water into its vapour is called __________.",
+        "chapter": "A Journey through States of Water",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "State for each of the following whether it is due to evaporation or condensation.",
+        "chapter": "A Journey through States of Water",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following statements are 'True'?",
+        "chapter": "A Journey through States of Water",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Where does the water go after washing clothes?",
+        "chapter": "A Journey through States of Water",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How are clouds formed?",
+        "chapter": "A Journey through States of Water",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why do we need to separate different components of a mixture? Give examples.",
+        "chapter": "Methods of Separation in Everyday Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is winnowing? Where is it used?",
+        "chapter": "Methods of Separation in Everyday Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How will you separate husk or dirt particles from a given sample of pulses before cooking?",
+        "chapter": "Methods of Separation in Everyday Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can you separate salt from water?",
+        "chapter": "Methods of Separation in Everyday Life",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How do we separate tea leaves from tea?",
+        "chapter": "Methods of Separation in Everyday Life",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is a habitat?",
+        "chapter": "Living Creatures: Exploring their Characteristics",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How are cactus adapted to survive in a desert?",
+        "chapter": "Living Creatures: Exploring their Characteristics",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The presence of specific features, which enable a plant or an animal to live in a particular habitat, is called _____.",
+        "chapter": "Living Creatures: Exploring their Characteristics",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Do all living things need food?",
+        "chapter": "Living Creatures: Exploring their Characteristics",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Do all living things show growth?",
+        "chapter": "Living Creatures: Exploring their Characteristics",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the composition of air?",
+        "chapter": "Nature’s Treasures",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which gas in the atmosphere is essential for respiration?",
+        "chapter": "Nature’s Treasures",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How will you prove that air supports burning?",
+        "chapter": "Nature’s Treasures",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Is air present everywhere around us?",
+        "chapter": "Nature’s Treasures",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is air made up of?",
+        "chapter": "Nature’s Treasures",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Answer the following questions: (a) If the moon revolves around the Earth, then the Earth revolves around the _________.",
+        "chapter": "Beyond Earth",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "True or False: The Sun is a star.",
+        "chapter": "Beyond Earth",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: The group of stars that appears to form a pattern in the sky is known as a __________.",
+        "chapter": "Beyond Earth",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why do we see the moon changing its shape every day?",
+        "chapter": "Beyond Earth",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the universe?",
+        "chapter": "Beyond Earth",
+        "type": "In-text Question",
+        "source": "converted.json"
+      }
+    ]
+  },
+  "7": {
+    "Science": [
+      {
+        "question": "Why do organisms take food?",
+        "chapter": "Nutrition in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Distinguish between a parasite and a saprotroph.",
+        "chapter": "Nutrition in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How would you test the presence of starch in leaves?",
+        "chapter": "Nutrition in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give a brief description of the process of synthesis of food in green plants.",
+        "chapter": "Nutrition in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho wants to know how plants prepare their own food.",
+        "chapter": "Nutrition in Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know why our body cannot make food from carbon dioxide, water and minerals like plants do.",
+        "chapter": "Nutrition in Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the function of stomata in leaves?",
+        "chapter": "Nutrition in Plants",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Write the word equation for photosynthesis.",
+        "chapter": "Nutrition in Plants",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Differentiate between a parasite and a saprotroph.",
+        "chapter": "Nutrition in Plants",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The main steps of nutrition in humans are __________, __________, __________, __________ and __________.",
+        "chapter": "Nutrition in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Mark 'T' if the statement is true and 'F' if it is false.",
+        "chapter": "Nutrition in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Tick (âˆš) mark the correct answer in each of the following: (a) Fat is completely digested in the",
+        "chapter": "Nutrition in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho is fascinated by the highly coiled small intestine seen in Fig. 2.2. He wants to know its length.",
+        "chapter": "Nutrition in Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know how food moves in the opposite direction during vomiting.",
+        "chapter": "Nutrition in Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "State similarities and differences between the laboratory thermometer and the clinical thermometer.",
+        "chapter": "Heat",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples each of conductors and insulators of heat.",
+        "chapter": "Heat",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) The hotness of an object is determined by its __________.",
+        "chapter": "Heat",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho says, 'My left hand tells me that the water in mug C is hot and the right hand tells me that the same water is cold. What should I conclude?'",
+        "chapter": "Heat",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli asks: 'Does it mean that heat will not be transferred if the temperature of two objects is the same?'",
+        "chapter": "Heat",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "State differences between acids and bases.",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Ammonia is found in many household products, such as window cleaners. It turns red litmus blue. What is its nature?",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name the source from which litmus solution is obtained. What is the use of this solution?",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can I taste all substances to find their taste?",
+        "chapter": "Acids, Bases and Salts",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli brought the following paheli (riddle) for you.",
+        "chapter": "Acids, Bases and Salts",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Classify the changes involved in the following processes as physical or chemical changes:",
+        "chapter": "Physical and Chemical Changes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "State whether the following statements are true or false. In case a statement is false, write the corrected statement in your notebook.",
+        "chapter": "Physical and Chemical Changes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks in the following statements:",
+        "chapter": "Physical and Chemical Changes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli said that even digestion is a chemical change.",
+        "chapter": "Physical and Chemical Changes",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho added dilute sulphuric acid to lime water. Will the reaction mixture become hot or cool?",
+        "chapter": "Physical and Chemical Changes",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why does an athlete breathe faster and deeper than usual after finishing the race?",
+        "chapter": "Respiration in Organisms",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "List the similarities and differences between aerobic and anaerobic respiration.",
+        "chapter": "Respiration in Organisms",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why do we often sneeze when we inhale a lot of dust-laden air?",
+        "chapter": "Respiration in Organisms",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho wants to know if cockroaches, snails, fish, earthworms, ants and mosquitoes also have lungs.",
+        "chapter": "Respiration in Organisms",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know why we yawn when we are sleepy or drowsy.",
+        "chapter": "Respiration in Organisms",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Match structures given in Column I with functions given in Column II.",
+        "chapter": "Transportation in Animals and Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (i) The blood from the heart is transported to all parts of the body by the __________.",
+        "chapter": "Transportation in Animals and Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Choose the correct option: (a) In plants, water is transported through",
+        "chapter": "Transportation in Animals and Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wonders which side of the heart will have oxygen-rich blood and which side will have carbon dioxide-rich blood.",
+        "chapter": "Transportation in Animals and Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho thinks that plants may have pipes to transport water to the entire plant like we have in our homes for the supply of water.",
+        "chapter": "Transportation in Animals and Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Production of new individuals from the vegetative part of parent is called_____________.",
+        "chapter": "Reproduction in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Describe the different methods of asexual reproduction. Give examples.",
+        "chapter": "Reproduction in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain what you understand by sexual reproduction.",
+        "chapter": "Reproduction in Plants",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli thought that new plants always grow from seeds. But, she has never seen the seeds of sugarcane, potato and rose. She wants to know how these plants reproduce.",
+        "chapter": "Reproduction in Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho wants to know if there is any advantage of vegetative propagation.",
+        "chapter": "Reproduction in Plants",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Classify the following as motion along a straight line, circular or oscillatory motion:",
+        "chapter": "Motion and Time",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following are not correct?",
+        "chapter": "Motion and Time",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "A simple pendulum takes 32 s to complete 20 oscillations. What is the time period of the pendulum?",
+        "chapter": "Motion and Time",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wondered how time was measured when pendulum clocks were not available.",
+        "chapter": "Motion and Time",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho wants to know whether there is any device that measures the speed.",
+        "chapter": "Motion and Time",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Draw in your notebook the symbols to represent the following components of electrical circuits:",
+        "chapter": "Electric Current and its Effects",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Draw the circuit diagram to represent the circuit shown in Fig.10.21.",
+        "chapter": "Electric Current and its Effects",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fig.10.22 shows four cells fixed on a board. Draw lines to indicate how you will connect their terminals with wires to make a battery of four cells.",
+        "chapter": "Electric Current and its Effects",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli and Boojho wonder whether the batteries used in tractors, trucks and inverters are also made from cells. Then why is it called a battery?",
+        "chapter": "Electric Current and its Effects",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho could not see element in an electric iron.",
+        "chapter": "Electric Current and its Effects",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) An image that cannot be obtained on a screen is called ____________.",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Mark 'T' if the statement is true and 'F' if it is false:",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Match the items given in Column I with one or more items of Column II.",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know, what makes things visible to us?",
+        "chapter": "Light",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho noted in his notebook: Is it not surprising that my image is of the same size as me whether the mirror is small or large?",
+        "chapter": "Light",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain how animals dwelling in the forest help it grow and regenerate.",
+        "chapter": "Forests: Our Lifeline",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain how forests prevent floods.",
+        "chapter": "Forests: Our Lifeline",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are decomposers? Name any two of them. What do they do in the forest?",
+        "chapter": "Forests: Our Lifeline",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli reminded Prof Ahmad that he had not explained why forests are called green lungs.",
+        "chapter": "Forests: Our Lifeline",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho recalled what he had learnt about the water cycle in Class VI. Trees take in water from their roots and release water vapour into the air through evaporation.",
+        "chapter": "Forests: Our Lifeline",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Cleaning of water is a process of removing ____________.",
+        "chapter": "Wastewater Story",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is sewage? Explain why it is harmful to discharge untreated sewage into rivers or seas.",
+        "chapter": "Wastewater Story",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why should oils and fats be not released in the drain? Explain.",
+        "chapter": "Wastewater Story",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wonders how!",
+        "chapter": "Wastewater Story",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Bhoojo wants to know how sewage is disposed of in an aeroplane.",
+        "chapter": "Wastewater Story",
+        "type": "In-text Question",
+        "source": "converted.json"
+      }
+    ]
+  },
+  "8": {
+    "Science": [
+      {
+        "question": "Select the correct word from the following list and fill in the blanks.",
+        "chapter": "Crop Production and Management",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Match items in column A with those in column B.",
+        "chapter": "Crop Production and Management",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples of each: (a) Kharif crop (b) Rabi crop",
+        "chapter": "Crop Production and Management",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I saw a healthy crop growing in a farm. In the neighbouring farm, the plants were weak. Why do some plants grow better than others?",
+        "chapter": "Crop Production and Management",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is a weedicide?",
+        "chapter": "Crop Production and Management",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Microorganisms can be seen with the help of a ____________.",
+        "chapter": "Microorganisms: Friend and Foe",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Tick the correct answer: (a) Yeast is used in the production of",
+        "chapter": "Microorganisms: Friend and Foe",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Match the organisms in Column A with their action in Column B.",
+        "chapter": "Microorganisms: Friend and Foe",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I saw that my mother added a little curd to warm milk to set curd for the next day. I wonder why?",
+        "chapter": "Microorganisms: Friend and Foe",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli is keen to know whether her beautiful shoes, which she wore on special occasions, were spoiled by fungi during the rainy season.",
+        "chapter": "Microorganisms: Friend and Foe",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are the advantages of using CNG and LPG as fuels?",
+        "chapter": "Coal and Petroleum",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name the petroleum product used for surfacing of roads.",
+        "chapter": "Coal and Petroleum",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Describe how coal is formed from dead vegetation. What is this process called?",
+        "chapter": "Coal and Petroleum",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can coal, petroleum and natural gas be prepared in the laboratory from dead organisms?",
+        "chapter": "Coal and Petroleum",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can we use all our natural resources forever?",
+        "chapter": "Coal and Petroleum",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "List conditions under which combustion can take place.",
+        "chapter": "Combustion and Flame",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Burning of wood and coal causes __________ of air.",
+        "chapter": "Combustion and Flame",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain how the use of CNG in automobiles has reduced pollution in our cities.",
+        "chapter": "Combustion and Flame",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can you burn a piece of wood by bringing a lighted matchstick near it?",
+        "chapter": "Combustion and Flame",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "We have read that the sun produces its own heat and light. Is it also some kind of combustion?",
+        "chapter": "Combustion and Flame",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) A place where animals are protected in their natural habitat is called __________.",
+        "chapter": "Conservation of Plants and Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Differentiate between the following: (a) Wildlife sanctuary and biosphere reserve",
+        "chapter": "Conservation of Plants and Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Discuss the effects of deforestation on the following: (a) Wild animals",
+        "chapter": "Conservation of Plants and Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I have heard that some of the endemic species may vanish. Is it true?",
+        "chapter": "Conservation of Plants and Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Are only big animals facing extinction?",
+        "chapter": "Conservation of Plants and Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain the importance of reproduction in organisms.",
+        "chapter": "Reproduction in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Describe the process of fertilisation in human beings.",
+        "chapter": "Reproduction in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Choose the most appropriate answer: (a) Internal fertilisation occurs",
+        "chapter": "Reproduction in Animals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Boojho recalls that the size of eggs in animals varies. The egg may be very small as in humans, much larger as in hens. Ostrich egg is the largest!",
+        "chapter": "Reproduction in Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli wants to know why animals produce so many eggs and sperms.",
+        "chapter": "Reproduction in Animals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the term used for chemical secretions of endocrine glands responsible for changes taking place in the body?",
+        "chapter": "Reaching the Age of Adolescence",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define adolescence.",
+        "chapter": "Reaching the Age of Adolescence",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is menstruation? Explain.",
+        "chapter": "Reaching the Age of Adolescence",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I wonder how long this period marked by changes in the body will last!",
+        "chapter": "Reaching the Age of Adolescence",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Many of my classmates have a hoarse voice. Now I know why?",
+        "chapter": "Reaching the Age of Adolescence",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples each of situations in which you push or pull to change the state of motion of objects.",
+        "chapter": "Force and Pressure",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give two examples of situations in which applied force causes a change in the shape of an object.",
+        "chapter": "Force and Pressure",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks in the following statements: (a) To draw water from a well we have to __________ at the rope.",
+        "chapter": "Force and Pressure",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I learnt in Class VI that a magnet attracts a piece of iron towards it. Is attraction also a pull?",
+        "chapter": "Force and Pressure",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Does it mean that the net force on an object is zero if the two forces acting on it in opposite directions are equal?",
+        "chapter": "Force and Pressure",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why do shoulder bags have broad straps?",
+        "chapter": "Force and Pressure",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Identify the agent exerting the force if you squeeze a lemon.",
+        "chapter": "Force and Pressure",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain why atmospheric pressure does not crush us.",
+        "chapter": "Force and Pressure",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Friction opposes the _____________ between the surfaces in contact with each other.",
+        "chapter": "Friction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Four children were asked to arrange forces due to rolling, static and sliding frictions in a decreasing order. Choose the correct arrangement.",
+        "chapter": "Friction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Alida runs her toy car on dry marble floor, wet marble floor, newspaper and towel spread on the floor. The force of friction acting on the car on different surfaces in increasing order will be",
+        "chapter": "Friction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Can we reduce friction to zero by polishing surfaces or using large amount of lubricants?",
+        "chapter": "Friction",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "I shall try the activity by wrapping a piece of sandpaper around the cell.",
+        "chapter": "Friction",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Choose the correct answer. Sound can travel through",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Voice of which of the following is likely to have minimum frequency?",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "In the following statements, tick 'T' against those which are true, and 'F' against those which are false.",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I wonder why my voice is different from that of my teacher.",
+        "chapter": "Sound",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Oh! That is how whales and dolphins might be communicating under water.",
+        "chapter": "Sound",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fill in the blanks: (a) Most liquids that conduct electricity are solutions of __________, __________ and __________.",
+        "chapter": "Chemical Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "When the free ends of a tester are dipped into a solution, the magnetic needle shows deflection. Can you explain the reason?",
+        "chapter": "Chemical Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name three liquids, which when tested in the manner shown in Fig.11.9, may cause the magnetic needle to deflect.",
+        "chapter": "Chemical Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Paheli and Boojho want to remind you that one should not experiment with the electric supply from the mains or a generator or an inverter.",
+        "chapter": "Chemical Effects of Electric Current",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "When the free ends of the tester do not touch each other, there is an air gap between them. Paheli knows that air is a poor conductor of electricity.",
+        "chapter": "Chemical Effects of Electric Current",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following cannot be charged easily by friction?",
+        "chapter": "Some Natural Phenomena",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "When a glass rod is rubbed with a piece of silk cloth the rod",
+        "chapter": "Some Natural Phenomena",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Write T against true and F against false in the following statements.",
+        "chapter": "Some Natural Phenomena",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I wonder why they took so many years to realise the similarity.",
+        "chapter": "Some Natural Phenomena",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "If scientists know so much about earthquakes, can they also predict when and where the next one will strike?",
+        "chapter": "Some Natural Phenomena",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Suppose you are in a dark room. Can you see objects in the room? Can you see objects outside the room. Explain.",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Differentiate between regular and diffused reflection. Does diffused reflection mean the failure of the laws of reflection?",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Mention against each of the following whether regular or diffused reflection will take place when a beam of light strikes. Justify your answer in each case.",
+        "chapter": "Light",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "I have a question. Can the reflected rays be further reflected if incident on another mirror?",
+        "chapter": "Light",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What would happen if I threw the light on the mirror along the normal.",
+        "chapter": "Light",
+        "type": "In-text Question",
+        "source": "converted.json"
+      }
+    ]
+  },
+  "9": {
+    "Science": [
+      {
+        "question": "Convert the following temperatures to the celsius scale. (a) 293 K (b) 470 K",
+        "chapter": "Matter in Our Surroundings",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Convert the following temperatures to the kelvin scale. (a) 25 Â°C (b) 373 Â°C",
+        "chapter": "Matter in Our Surroundings",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give reason for the following observations. (a) Naphthalene balls disappear with time without leaving any solid.",
+        "chapter": "Matter in Our Surroundings",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following are matter? Chair, air, love, smell, hate, almonds, thought, cold, lemon water, smell of perfume.",
+        "chapter": "Matter in Our Surroundings",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Convert the following temperature to celsius scale: a. 300 K b. 573 K",
+        "chapter": "Matter in Our Surroundings",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which separation techniques will you apply for the separation of the following?",
+        "chapter": "Is Matter Around Us Pure?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Write the steps you would use for making tea. Use the words solution, solvent, solute, dissolve, soluble, insoluble, filtrate and residue.",
+        "chapter": "Is Matter Around Us Pure?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Pragya tested the solubility of three different substances at different temperatures and collected the data as given below...",
+        "chapter": "Is Matter Around Us Pure?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is meant by a substance?",
+        "chapter": "Is Matter Around Us Pure?",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Differentiate between homogeneous and heterogeneous mixtures with examples.",
+        "chapter": "Is Matter Around Us Pure?",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A 0.24 g sample of compound of oxygen and boron was found by analysis to contain 0.096 g of boron and 0.144 g of oxygen. Calculate the percentage composition of the compound by weight.",
+        "chapter": "Atoms and Molecules",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "When 3.0 g of carbon is burnt in 8.00 g oxygen, 11.00 g of carbon dioxide is produced. What mass of carbon dioxide will be formed when 3.00 g of carbon is burnt in 50.00 g of oxygen? Which law of chemical combination will govern your answer?",
+        "chapter": "Atoms and Molecules",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are polyatomic ions? Give examples.",
+        "chapter": "Atoms and Molecules",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "In a reaction, 5.3 g of sodium carbonate reacted with 6 g of acetic acid. The products were 2.2 g of carbon dioxide, 0.9 g water and 8.2 g of sodium acetate. Show that these observations are in agreement with the law of conservation of mass.",
+        "chapter": "Atoms and Molecules",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define the atomic mass unit.",
+        "chapter": "Atoms and Molecules",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Compare the properties of electrons, protons and neutrons.",
+        "chapter": "Structure of the Atom",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are the limitations of J.J. Thomsonâ€™s model of the atom?",
+        "chapter": "Structure of the Atom",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are the limitations of Rutherfordâ€™s model of the atom?",
+        "chapter": "Structure of the Atom",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are canal rays?",
+        "chapter": "Structure of the Atom",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "On the basis of Thomsonâ€™s model of an atom, explain how the atom is neutral as a whole.",
+        "chapter": "Structure of the Atom",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Make a comparison and write down ways in which plant cells are different from animal cells.",
+        "chapter": "The Fundamental Unit of Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How is a prokaryotic cell different from a eukaryotic cell?",
+        "chapter": "The Fundamental Unit of Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What would happen if the plasma membrane ruptures or breaks down?",
+        "chapter": "The Fundamental Unit of Life",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Who discovered cells, and how?",
+        "chapter": "The Fundamental Unit of Life",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why is the cell called the structural and functional unit of life?",
+        "chapter": "The Fundamental Unit of Life",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define the term \"tissue\".",
+        "chapter": "Tissues",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How many types of elements together make up the xylem tissue? Name them.",
+        "chapter": "Tissues",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How are simple tissues different from complex tissues in plants?",
+        "chapter": "Tissues",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is a tissue?",
+        "chapter": "Tissues",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Name types of simple tissues.",
+        "chapter": "Tissues",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "An athlete completes one round of a circular track of diameter 200 m in 40 s. What will be the distance covered and the displacement at the end of 2 minutes 20 s?",
+        "chapter": "Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Joseph jogs from one end A to the other end B of a straight 300 m road in 2 minutes 30 seconds and then turns around and jogs 100 m back to point C in another 1 minute. What are Josephâ€™s average speeds and velocities in jogging (a) from A to B and (b) from A to C?",
+        "chapter": "Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Abdul, while driving to school, computes the average speed for his trip to be 20 km hâ€“1. On his return trip along the same route, there is less traffic and the average speed is 30 km hâ€“1. What is the average speed for Abdulâ€™s trip?",
+        "chapter": "Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "An object has moved through a distance. Can it have zero displacement? If yes, support your answer with an example.",
+        "chapter": "Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Distinguish between speed and velocity.",
+        "chapter": "Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "An object experiences a net zero external unbalanced force. Is it possible for the object to be travelling with a non-zero velocity? If yes, state the conditions that must be placed on the magnitude and direction of the velocity. If no, provide a reason.",
+        "chapter": "Force and Laws of Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "When a carpet is beaten with a stick, dust comes out of it. Explain.",
+        "chapter": "Force and Laws of Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why is it advised to tie any luggage kept on the roof of a bus with a rope?",
+        "chapter": "Force and Laws of Motion",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following has more inertia: (a) a rubber ball and a stone of the same size? (b) a bicycle and a train? (c) a five-rupees coin and a one-rupee coin?",
+        "chapter": "Force and Laws of Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "From a rifle of mass 4 kg, a bullet of mass 50 g is fired with an initial velocity of 35 m s-1. Calculate the initial recoil velocity of the rifle.",
+        "chapter": "Force and Laws of Motion",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How does the force of gravitation between two objects change when the distance between them is reduced to half?",
+        "chapter": "Gravitation",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Gravitational force acts on all objects in proportion to their masses. Why then, a heavy object does not fall faster than a light object?",
+        "chapter": "Gravitation",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the magnitude of the gravitational force between the earth and a 1 kg object on its surface? (Mass of the earth is 6 x 10^24 kg and radius of the earth is 6.4 x 10^6 m.)",
+        "chapter": "Gravitation",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "State the universal law of gravitation.",
+        "chapter": "Gravitation",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What do you mean by free fall?",
+        "chapter": "Gravitation",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "State the Universal Law of Gravitation.",
+        "chapter": "Gravitation",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why does a crumpled ball of paper fall faster than a flat sheet?",
+        "chapter": "Gravitation",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "If mass is 10kg, what is the weight on Earth (g=9.8) and on the Moon (g=1.63)?",
+        "chapter": "Gravitation",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Look at the activities listed below. Reason out whether or not work is done in the light of your understanding of the term 'work'.",
+        "chapter": "Work and Energy",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "An object thrown at a certain angle to the ground moves in a curved path and falls back to the ground. The initial and the final points of the path of the object lie on the same horizontal line. What is the work done by the force of gravity on the object?",
+        "chapter": "Work and Energy",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "A battery lights a bulb. Describe the energy changes involved in the process.",
+        "chapter": "Work and Energy",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "A force of 7 N acts on an object. The displacement is, say 8 m, in the direction of the force. Let us take it that the force acts on the object through the displacement. What is the work done in this case?",
+        "chapter": "Work and Energy",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the kinetic energy of an object?",
+        "chapter": "Work and Energy",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is sound and how is it produced?",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Describe with the help of a diagram, how compressions and rarefactions are produced in air near a source of sound.",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why is sound wave called a longitudinal wave?",
+        "chapter": "Sound",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "How does the sound produced by a vibrating object in a medium reach your ear?",
+        "chapter": "Sound",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain how sound is produced by your school bell.",
+        "chapter": "Sound",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Explain any one method of crop production which ensures high yield.",
+        "chapter": "Improvement in Food Resources",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why are manure and fertilizers used in fields?",
+        "chapter": "Improvement in Food Resources",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are the advantages of inter-cropping and crop rotation?",
+        "chapter": "Improvement in Food Resources",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What do we get from cereals, pulses, fruits and vegetables?",
+        "chapter": "Improvement in Food Resources",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How do biotic and abiotic factors affect crop production?",
+        "chapter": "Improvement in Food Resources",
+        "type": "In-text Question",
+        "source": "converted.json"
+      }
+    ],
+    "Science (Biology)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: The Fundamental Unit of Life",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Tissues",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 12: Improvement in Food Resources",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Science (Chemistry)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Matter in Our Surroundings",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Is Matter Around Us Pure?",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Atoms and Molecules",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Structure of the Atom",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Civics)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: What is Democracy? Why Democracy?",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Constitutional Design",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Electoral Politics",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Working of Institutions",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Democratic Rights",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Economics)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: The Story of Village Palampur",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: People as Resource",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Poverty as a Challenge",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Food Security in India",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Geography)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: India – Size and Location",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Physical Features of India",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Drainage",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Climate",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Natural Vegetation and Wildlife",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Population",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (History)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: The French Revolution",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Socialism in Europe and the Russian Revolution",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Nazism and the Rise of Hitler",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Forest Society and Colonialism",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Pastoralists in the Modern World",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Peasants and Farmers",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7: History and Sport: The Story of Cricket",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 8: Clothing: A Social History",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Mathematics": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Number Systems",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Polynomials",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Coordinate Geometry",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Linear Equations in Two Variables",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Introduction to Euclid’s Geometry",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Lines and Angles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7: Triangles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 8: Quadrilaterals",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 9: Circles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 10: Heron’s Formula",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 11: Surface Areas and Volumes",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 12: Statistics",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Science (Physics)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7: Motion",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 8: Force and Laws of Motion",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 9: Gravitation",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 10: Work and Energy",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 11: Sound",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ]
+  },
+  "10": {
+    "Science": [
+      {
+        "question": "Which of the statements about the reaction below are incorrect? 2PbO(s) + C(s) -> 2Pb(s) + CO2(g)",
+        "chapter": "Chemical Reactions and Equations",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Fe2O3 + 2Al -> Al2O3 + 2Fe. The above reaction is an example of a",
+        "chapter": "Chemical Reactions and Equations",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What happens when dilute hydrochloric acid is added to iron fillings? Tick the correct answer.",
+        "chapter": "Chemical Reactions and Equations",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "chapter": "Chemical Reactions and Equations",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Write the balanced equation for the following chemical reactions.",
+        "chapter": "Chemical Reactions and Equations",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A solution turns red litmus blue, its pH is likely to be",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "A solution reacts with crushed egg-shells to give a gas that turns lime-water milky. The solution contains",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "10 mL of a solution of NaOH is found to be completely neutralised by 8 mL of a given solution of HCl. If we take 20 mL of the same solution of NaOH, the amount HCl solution (the same solution as before) required to neutralise it will be",
+        "chapter": "Acids, Bases and Salts",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "You have been provided with three test tubes. One of them contains distilled water and the other two contain an acidic solution and a basic solution, respectively. If you are given only red litmus paper, how will you identify the contents of each test tube?",
+        "chapter": "Acids, Bases and Salts",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why should curd and sour substances not be kept in brass and copper vessels?",
+        "chapter": "Acids, Bases and Salts",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following pairs will give displacement reactions?",
+        "chapter": "Metals and Non-metals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following methods is suitable for preventing an iron frying pan from rusting?",
+        "chapter": "Metals and Non-metals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "An element reacts with oxygen to give a compound with a high melting point. This compound is also soluble in water. The element is likely to be",
+        "chapter": "Metals and Non-metals",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Give an example of a metal which (i) is a liquid at room temperature.",
+        "chapter": "Metals and Non-metals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why is sodium kept immersed in kerosene oil?",
+        "chapter": "Metals and Non-metals",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Ethane, with the molecular formula C2H6 has",
+        "chapter": "Carbon and its Compounds",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Butanone is a four-carbon compound with the functional group",
+        "chapter": "Carbon and its Compounds",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "While cooking, if the bottom of the vessel is getting blackened on the outside, it means that",
+        "chapter": "Carbon and its Compounds",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What would be the electron dot structure of carbon dioxide which has the formula CO2?",
+        "chapter": "Carbon and its Compounds",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How many structural isomers can you draw for pentane?",
+        "chapter": "Carbon and its Compounds",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "The kidneys in human beings are a part of the system for",
+        "chapter": "Life Processes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The xylem in plants are responsible for",
+        "chapter": "Life Processes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The autotrophic mode of nutrition requires",
+        "chapter": "Life Processes",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why is diffusion insufficient to meet the oxygen requirements of multi-cellular organisms like humans?",
+        "chapter": "Life Processes",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are the differences between autotrophic nutrition and heterotrophic nutrition?",
+        "chapter": "Life Processes",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following is a plant hormone?",
+        "chapter": "Control and Coordination",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The gap between two neurons is called a",
+        "chapter": "Control and Coordination",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The brain is responsible for",
+        "chapter": "Control and Coordination",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the difference between a reflex action and walking?",
+        "chapter": "Control and Coordination",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are plant hormones?",
+        "chapter": "Control and Coordination",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Asexual reproduction takes place through budding in",
+        "chapter": "How do Organisms Reproduce?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following is not a part of the female reproductive system in human beings?",
+        "chapter": "How do Organisms Reproduce?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The anther contains",
+        "chapter": "How do Organisms Reproduce?",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is the importance of DNA copying in reproduction?",
+        "chapter": "How do Organisms Reproduce?",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How does binary fission differ from multiple fission?",
+        "chapter": "How do Organisms Reproduce?",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A Mendelian experiment consisted of breeding tall pea plants bearing violet flowers with short pea plants bearing white flowers. The progeny all bore violet flowers, but almost half of them were short. This suggests that the genetic make-up of the tall parent can be depicted as",
+        "chapter": "Heredity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "A study found that children with light-coloured eyes are likely to have parents with light-coloured eyes. On this basis, can we say anything about whether the light eye colour trait is dominant or recessive? Why or why not?",
+        "chapter": "Heredity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Outline a project which aims to find the dominant coat colour in dogs.",
+        "chapter": "Heredity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "If a trait A exists in 10% of a population of an asexually reproducing species and a trait B exists in 60% of the same population, which trait is likely to have arisen earlier?",
+        "chapter": "Heredity",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "How do Mendelâ€™s experiments show that traits may be dominant or recessive?",
+        "chapter": "Heredity",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which one of the following materials cannot be used to make a lens?",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The image formed by a concave mirror is observed to be virtual, erect and larger than the object. Where should be the position of the object?",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Where should an object be placed in front of a convex lens to get a real image of the size of the object?",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define the principal focus of a concave mirror.",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A ray of light travelling in air enters obliquely into water. Does the light ray bend towards the normal or away from the normal? Why?",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define the principal focus of a concave mirror.",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "An object is at 20cm from a convex lens of focal length 10cm. Find the image position.",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why does a stick appear bent when half-immersed in water?",
+        "chapter": "Light – Reflection and Refraction",
+        "type": "Practice Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "The human eye can focus on objects at different distances by adjusting the focal length of the eye lens. This is due to",
+        "chapter": "The Human Eye and the Colourful World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The human eye forms the image of an object at its",
+        "chapter": "The Human Eye and the Colourful World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "The least distance of distinct vision for a young adult with normal vision is about",
+        "chapter": "The Human Eye and the Colourful World",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What is meant by power of accommodation of the eye?",
+        "chapter": "The Human Eye and the Colourful World",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A person with a myopic eye cannot see objects beyond 1.2 m distinctly. What should be the type of the corrective lens used to restore proper vision?",
+        "chapter": "The Human Eye and the Colourful World",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "A piece of wire of resistance R is cut into five equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R/R' is",
+        "chapter": "Electricity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following terms does not represent electrical power in a circuit?",
+        "chapter": "Electricity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be",
+        "chapter": "Electricity",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "What does an electric circuit mean?",
+        "chapter": "Electricity",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Define the unit of current.",
+        "chapter": "Electricity",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following correctly describes the magnetic field near a long straight wire?",
+        "chapter": "Magnetic Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "At the time of short circuit, the current in the circuit",
+        "chapter": "Magnetic Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "State whether the following statements are true or false.",
+        "chapter": "Magnetic Effects of Electric Current",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why does a compass needle get deflected when brought near a bar magnet?",
+        "chapter": "Magnetic Effects of Electric Current",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Draw magnetic field lines around a bar magnet.",
+        "chapter": "Magnetic Effects of Electric Current",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following groups contain only biodegradable items?",
+        "chapter": "Our Environment",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following constitute a food-chain?",
+        "chapter": "Our Environment",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Which of the following are environment-friendly practices?",
+        "chapter": "Our Environment",
+        "type": "NCERT Exercise",
+        "source": "converted.json"
+      },
+      {
+        "question": "Why are some substances biodegradable and some non-biodegradable?",
+        "chapter": "Our Environment",
+        "type": "In-text Question",
+        "source": "converted.json"
+      },
+      {
+        "question": "What are trophic levels? Give an example of a food chain and state the different trophic levels in it.",
+        "chapter": "Our Environment",
+        "type": "In-text Question",
+        "source": "converted.json"
+      }
+    ],
+    "Science (Biology)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5 : Life Processes",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6 : Control and Coordination",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7 : How do Organisms Reproduce?",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 8 : Heredity",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 13 : Our Environment",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Science (Chemistry)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1 : Chemical Reactions and Equations",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2 : Acids, Bases and Salts",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3 : Metals and Non-metals",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4 : Carbon and its Compounds",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Economics)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Development",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Sectors of the Indian economy",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Money and credit",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Globalisation and the Indian Economy ",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Consumer Rights",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Geography)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Resources and Development",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Forest and Wildlife Resources",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Water Resources",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Agriculture",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Minerals and Energy Resources",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Manufacturing Industries",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7: Lifelines of National Economy",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (History)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: The Rise of Nationalism in Europe",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Nationalism in India",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: The Making of a Global World",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: The Age of Industrialisation",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Print Culture and the Modern World",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Mathematics": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Real Numbers",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Polynomials",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Pair of Linear Equations in Two Variables",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Quadratic Equations",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Arithmetic Progressions",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 6: Triangles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 7: Coordinate Geometry",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 8: Introduction to Trigonometry",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 9: Some Applications of Trigonometry",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 10: Circles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 11: Areas Related to Circles",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 12: Surface Areas and Volumes",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 13: Statistics",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 14: Probability",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Science (Physics)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 9 : Light - Reflection and refraction",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 10 : The Human Eye and the Colourful World",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 11 : Electricity",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 12 : Magnetic Effects of Electric Current",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ],
+    "Social Science (Political Science)": [
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 1: Power-sharing",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 2: Federalism",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 3: Gender, Religion and Caste",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 4: Political Parties ",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      },
+      {
+        "question": "",
+        "answer": "",
+        "chapter": "Chapter 5: Outcomes of Democracy",
+        "type": "AceNCERT",
+        "source": "AceNCERT"
+      }
+    ]
+  }
+}

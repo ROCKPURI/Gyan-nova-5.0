@@ -1,0 +1,17 @@
+# Gyaannova AI Tutor - Python Dependencies
+
+# Core AI Integration
+ollama>=0.1.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+
+# Web Backend
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Data Processing
+requests>=2.31.0
+
+# Optional: For better JSON handling
+python-json-logger>=2.0.0

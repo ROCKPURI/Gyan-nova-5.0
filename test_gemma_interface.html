@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyaannova AI Tutor - Test Interface</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .status {
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .status.connected {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status.disconnected {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+            font-family: inherit;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .response-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            display: none;
+        }
+
+        .response-box.show {
+            display: block;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .response-box h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .response-content {
+            color: #333;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .examples {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e7f3ff;
+            border-radius: 8px;
+        }
+
+        .examples h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .example-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 5px;
+            background: white;
+            border: 1px solid #667eea;
+            border-radius: 5px;
+            color: #667eea;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .example-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Gyaannova AI Tutor</h1>
+        <p class="subtitle">Powered by Gemma 2 - Made by Indian students for Indian students</p>
+
+        <div id="status" class="status disconnected">
+            🔴 Checking connection to AI backend...
+        </div>
+
+        <div class="input-group">
+            <label for="grade">Class / Grade</label>
+            <select id="grade">
+                <option value="6">Class 6</option>
+                <option value="7" selected>Class 7</option>
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10">Class 10</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="topic">Topic (Optional)</label>
+            <input type="text" id="topic" placeholder="e.g., Photosynthesis, Algebra, etc.">
+        </div>
+
+        <div class="input-group">
+            <label for="question">Your Question</label>
+            <textarea id="question" placeholder="Ask anything... e.g., What is photosynthesis?"></textarea>
+        </div>
+
+        <div class="input-group">
+            <label>
+                <input type="checkbox" id="hintOnly"> Give me a hint only (for practice problems)
+            </label>
+        </div>
+
+        <button id="askBtn" onclick="askQuestion()">Ask AI Tutor</button>
+
+        <div class="examples">
+            <h4>💡 Try these examples:</h4>
+            <span class="example-btn" onclick="setExample('What is photosynthesis?')">Photosynthesis</span>
+            <span class="example-btn" onclick="setExample('Explain Pythagoras theorem')">Pythagoras Theorem</span>
+            <span class="example-btn" onclick="setExample('What are fractions?')">Fractions</span>
+            <span class="example-btn" onclick="setExample('How does digestion work?')">Digestion</span>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p style="margin-top: 15px; color: #667eea;">AI is thinking...</p>
+        </div>
+
+        <div class="response-box" id="responseBox">
+            <h3>📚 AI Tutor's Response:</h3>
+            <div class="response-content" id="responseContent"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:5000';
+
+        // Check backend status on load
+        async function checkStatus() {
+            try {
+                const response = await fetch(`${API_URL}/api/health`);
+                const data = await response.json();
+                
+                const statusDiv = document.getElementById('status');
+                statusDiv.className = 'status connected';
+                statusDiv.innerHTML = `🟢 Connected to AI Backend | Model: ${data.model} | Knowledge Base: ${data.knowledge_base_loaded ? 'Loaded' : 'Not loaded'}`;
+            } catch (error) {
+                const statusDiv = document.getElementById('status');
+                statusDiv.className = 'status disconnected';
+                statusDiv.innerHTML = '🔴 Cannot connect to AI backend. Make sure to run: python gemma_tutor_backend.py';
+            }
+        }
+
+        // Ask question
+        async function askQuestion() {
+            const question = document.getElementById('question').value.trim();
+            const grade = document.getElementById('grade').value;
+            const topic = document.getElementById('topic').value.trim();
+            const hintOnly = document.getElementById('hintOnly').checked;
+
+            if (!question) {
+                alert('Please enter a question!');
+                return;
+            }
+
+            // Show loading
+            document.getElementById('loading').classList.add('show');
+            document.getElementById('responseBox').classList.remove('show');
+            document.getElementById('askBtn').disabled = true;
+
+            try {
+                const response = await fetch(`${API_URL}/api/ask`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        question: question,
+                        grade: parseInt(grade),
+                        topic: topic || null,
+                        learning_style: 'simple',
+                        hint_only: hintOnly
+                    })
+                });
+
+                const data = await response.json();
+
+                // Hide loading
+                document.getElementById('loading').classList.remove('show');
+
+                // Show response
+                document.getElementById('responseContent').textContent = data.answer;
+                document.getElementById('responseBox').classList.add('show');
+
+            } catch (error) {
+                document.getElementById('loading').classList.remove('show');
+                alert('Error: ' + error.message + '\n\nMake sure the backend is running: python gemma_tutor_backend.py');
+            } finally {
+                document.getElementById('askBtn').disabled = false;
+            }
+        }
+
+        // Set example question
+        function setExample(exampleQuestion) {
+            document.getElementById('question').value = exampleQuestion;
+        }
+
+        // Allow Enter to submit (Ctrl+Enter in textarea)
+        document.getElementById('question').addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'Enter') {
+                askQuestion();
+            }
+        });
+
+        // Check status on load
+        checkStatus();
+    </script>
+</body>
+</html>
